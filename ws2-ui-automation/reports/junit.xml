@@ -1,0 +1,104 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="2" time="46.981859">
+<testsuite name="login.spec.ts" timestamp="2026-12-23T13:05:14.707Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.838" errors="0">
+<testcase name="user navigates to the login page from the dashboard" classname="login.spec.ts" time="1.838">
+<system-err>
+<![CDATA[Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+]]>
+</system-err>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2026-12-23T13:05:14.707Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.001" errors="1">
+<testcase name="user navigates to the login page from the dashboard" classname="login.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-firefox\error-context.md]]
+
+[[ATTACHMENT|..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-firefox\trace.zip]]
+]]>
+</system-out>
+<system-err>
+<![CDATA[Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+]]>
+</system-err>
+<error message="browserType.launch: Failed to launch the browser process." type="Error">
+<![CDATA[  [firefox] › login.spec.ts:5:1 › user navigates to the login page from the dashboard ──────────────
+
+    Error: browserType.launch: Failed to launch the browser process.
+    Browser logs:
+
+    <launching> C:\Users\Sipho Sehlapelo\AppData\Local\ms-playwright\firefox-1589\firefox\firefox.exe -no-remote -wait-for-browser -foreground -profile C:\Users\SIPHOS~1\AppData\Local\Temp\playwright_firefoxdev_profile-2QG9BE -juggler-pipe -silent
+    <launched> pid=37980
+    [pid=37980] <process did exit: exitCode=255, signal=null>
+    [pid=37980] starting temporary directories cleanup
+    Call log:
+      - <launching> C:\Users\Sipho Sehlapelo\AppData\Local\ms-playwright\firefox-1589\firefox\firefox.exe -no-remote -wait-for-browser -foreground -profile C:\Users\SIPHOS~1\AppData\Local\Temp\playwright_firefoxdev_profile-2QG9BE -juggler-pipe -silent
+      - <launched> pid=37980
+      - [pid=37980] <process did exit: exitCode=255, signal=null>
+      - [pid=37980] starting temporary directories cleanup
+      - [pid=37980] <gracefully close start>
+      - [pid=37980] <kill>
+      - [pid=37980] <skipped force kill spawnedProcess.killed=false processClosed=true>
+      - [pid=37980] finished temporary directories cleanup
+      - [pid=37980] <gracefully close end>
+
+
+    Error Context: ..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2026-12-23T13:05:14.707Z" hostname="webkit" tests="1" failures="0" skipped="0" time="0.001" errors="1">
+<testcase name="user navigates to the login page from the dashboard" classname="login.spec.ts" time="0.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-webkit\error-context.md]]
+
+[[ATTACHMENT|..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-webkit\trace.zip]]
+]]>
+</system-out>
+<system-err>
+<![CDATA[Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+]]>
+</system-err>
+<error message="browserType.launch: Target page, context or browser has been closed" type="Error">
+<![CDATA[  [webkit] › login.spec.ts:5:1 › user navigates to the login page from the dashboard ───────────────
+
+    Error: browserType.launch: Target page, context or browser has been closed
+    Browser logs:
+
+    <launching> C:\Users\Sipho Sehlapelo\AppData\Local\ms-playwright\webkit-2413\Playwright.exe --inspector-pipe --disable-accelerated-compositing --no-startup-window
+    <launched> pid=37520
+    Call log:
+      - <launching> C:\Users\Sipho Sehlapelo\AppData\Local\ms-playwright\webkit-2413\Playwright.exe --inspector-pipe --disable-accelerated-compositing --no-startup-window
+      - <launched> pid=37520
+      - [pid=37520] <gracefully close start>
+      - [pid=37520] <kill>
+      - [pid=37520] <will force kill>
+      - [pid=37520] <process did exit: exitCode=3236495362, signal=null>
+      - [pid=37520] starting temporary directories cleanup
+      - [pid=37520] finished temporary directories cleanup
+      - [pid=37520] <gracefully close end>
+
+
+    Error Context: ..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\login-user-navigates-to-the-login-page-from-the-dashboard-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>
