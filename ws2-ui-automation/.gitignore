@@ -7,3 +7,5 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 .env
+ws2-ui-automation/.features-gen/
+ws2-ui-automation/reports/
