@@ -1,0 +1,2995 @@
+{
+  "info": {
+    "_postman_id": "44431936-c5ef-4c0a-8e98-b79a8137a349",
+    "name": "Intern Project API tests",
+    "description": "API tests for the URG Web Store (Project SENTINEL, WS3).\n\nRun the whole collection from the top: later requests use the token, basket and order saved by earlier ones.\n\nEvery request says which product risk it covers, which ISTQB technique was used, why, and what should happen. Expected results are what the shop SHOULD do, so a red test may be a real defect.\n\nNeeds only one setting: baseUrl.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "59053183",
+    "_collection_link": "https://go.postman.co/collection/59053183-44431936-c5ef-4c0a-8e98-b79a8137a349?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "1. Positive Tests",
+      "item": [
+        {
+          "name": "TC-API-01 Register a new customer",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// A new, random customer every run",
+                  "const id = pm.variables.replaceIn('{{$randomUUID}}');",
+                  "pm.environment.set('emailA', `user-${id}@example.com`);",
+                  "pm.environment.set('passwordA', `Pw!${id.slice(0, 12)}`);"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"email\",",
+                  "        \"role\",",
+                  "        \"isActive\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"email\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"role\": {",
+                  "          \"const\": \"customer\"",
+                  "        },",
+                  "        \"isActive\": {",
+                  "          \"type\": \"boolean\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{emailA}}\",\n  \"password\": \"{{passwordA}}\",\n  \"passwordRepeat\": \"{{passwordA}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-02 Log in with the correct credentials",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"authentication\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"authentication\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"token\",",
+                  "        \"bid\",",
+                  "        \"umail\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"token\": {",
+                  "          \"type\": \"string\",",
+                  "          \"minLength\": 1",
+                  "        },",
+                  "        \"bid\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"umail\": {",
+                  "          \"type\": \"string\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "",
+                  "// Token chaining: save it for later requests",
+                  "const auth = pm.response.json().authentication;",
+                  "pm.environment.set('tokenA', auth.token);",
+                  "pm.environment.set('basketIdA', auth.bid);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{emailA}}\",\n  \"password\": \"{{passwordA}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rest/user/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "user",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-03 Search for a specific product or product that has a match",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"array\",",
+                  "      \"minItems\": 1,",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"id\",",
+                  "          \"name\",",
+                  "          \"description\",",
+                  "          \"price\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"id\": {",
+                  "            \"type\": \"integer\"",
+                  "          },",
+                  "          \"name\": {",
+                  "            \"type\": \"string\"",
+                  "          },",
+                  "          \"description\": {",
+                  "            \"type\": \"string\"",
+                  "          },",
+                  "          \"price\": {",
+                  "            \"type\": \"number\"",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.test('Every result mentions juice', () => {",
+                  "  pm.response.json().data.forEach(p => pm.expect(`${p.name} ${p.description}`.toLowerCase()).to.include('juice'));",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/products/search?q=juice",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "products",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "juice"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-04 Add a product to the basket",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"ProductId\",",
+                  "        \"quantity\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"ProductId\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"quantity\": {",
+                  "          \"type\": \"integer\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.environment.set('itemIdA', pm.response.json().data.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ProductId\": 1,\n  \"BasketId\": \"{{basketIdA}}\",\n  \"quantity\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-05 Change the quantity of an added item in the basket to a chosen quantity",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"ProductId\",",
+                  "        \"quantity\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"ProductId\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"quantity\": {",
+                  "          \"type\": \"integer\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.test('Quantity is now 2', () => pm.expect(pm.response.json().data.quantity).to.eql(2));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/{{itemIdA}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                "{{itemIdA}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-06 View the basket",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"UserId\",",
+                  "        \"Products\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"UserId\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"Products\": {",
+                  "          \"type\": \"array\",",
+                  "          \"minItems\": 1,",
+                  "          \"items\": {",
+                  "            \"type\": \"object\",",
+                  "            \"required\": [",
+                  "              \"id\",",
+                  "              \"name\",",
+                  "              \"price\",",
+                  "              \"BasketItem\"",
+                  "            ],",
+                  "            \"properties\": {",
+                  "              \"id\": {",
+                  "                \"type\": \"integer\"",
+                  "              },",
+                  "              \"name\": {",
+                  "                \"type\": \"string\"",
+                  "              },",
+                  "              \"price\": {",
+                  "                \"type\": \"number\"",
+                  "              },",
+                  "              \"BasketItem\": {",
+                  "                \"type\": \"object\",",
+                  "                \"required\": [",
+                  "                  \"quantity\"",
+                  "                ],",
+                  "                \"properties\": {",
+                  "                  \"quantity\": {",
+                  "                    \"type\": \"integer\"",
+                  "                  }",
+                  "                }",
+                  "              }",
+                  "            }",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "const product = pm.response.json().data.Products[0];",
+                  "pm.test('Basket has 2 of product 1', () => {",
+                  "  pm.expect(product.id).to.eql(1);",
+                  "  pm.expect(product.BasketItem.quantity).to.eql(2);",
+                  "});",
+                  "pm.environment.set('productPrice', product.price);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/basket/{{basketIdA}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "basket",
+                "{{basketIdA}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-07 List delivery options",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"array\",",
+                  "      \"minItems\": 1,",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"id\",",
+                  "          \"name\",",
+                  "          \"price\",",
+                  "          \"eta\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"id\": {",
+                  "            \"type\": \"integer\"",
+                  "          },",
+                  "          \"name\": {",
+                  "            \"type\": \"string\"",
+                  "          },",
+                  "          \"price\": {",
+                  "            \"type\": \"number\"",
+                  "          },",
+                  "          \"eta\": {",
+                  "            \"type\": \"number\"",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "const delivery = pm.response.json().data[0];",
+                  "pm.environment.set('deliveryId', delivery.id);",
+                  "pm.environment.set('deliveryPrice', delivery.price);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Deliverys",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Deliverys"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-08 Save a delivery address",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"UserId\",",
+                  "        \"fullName\",",
+                  "        \"mobileNum\",",
+                  "        \"zipCode\",",
+                  "        \"streetAddress\",",
+                  "        \"city\",",
+                  "        \"country\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"UserId\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"fullName\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"mobileNum\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"zipCode\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"streetAddress\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"city\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"country\": {",
+                  "          \"type\": \"string\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.environment.set('addressIdA', pm.response.json().data.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Customer A\",\n  \"mobileNum\": 821234567,\n  \"zipCode\": \"2000\",\n  \"streetAddress\": \"1 Test Street\",\n  \"city\": \"Johannesburg\",\n  \"state\": \"Gauteng\",\n  \"country\": \"South Africa\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Addresss/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Addresss",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-09 Save a payment card",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"UserId\",",
+                  "        \"fullName\",",
+                  "        \"expMonth\",",
+                  "        \"expYear\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"UserId\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"fullName\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"expMonth\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"expYear\": {",
+                  "          \"type\": \"integer\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.environment.set('cardIdA', pm.response.json().data.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Customer A\",\n  \"cardNum\": 4111111111111111,\n  \"expMonth\": 12,\n  \"expYear\": 2090\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Cards/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Cards",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-10 Place the order",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"orderConfirmation\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"orderConfirmation\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.environment.set('orderId', pm.response.json().orderConfirmation);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"orderDetails\": {\n    \"paymentId\": \"{{cardIdA}}\",\n    \"addressId\": \"{{addressIdA}}\",\n    \"deliveryMethodId\": \"{{deliveryId}}\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rest/basket/{{basketIdA}}/checkout",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "basket",
+                "{{basketIdA}}",
+                "checkout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-11 Order appears in the order history with the right total",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"array\",",
+                  "      \"minItems\": 1,",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"orderId\",",
+                  "          \"totalPrice\",",
+                  "          \"deliveryPrice\",",
+                  "          \"delivered\",",
+                  "          \"products\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"orderId\": {",
+                  "            \"type\": \"string\"",
+                  "          },",
+                  "          \"totalPrice\": {",
+                  "            \"type\": \"number\"",
+                  "          },",
+                  "          \"deliveryPrice\": {",
+                  "            \"type\": \"number\"",
+                  "          },",
+                  "          \"delivered\": {",
+                  "            \"type\": \"boolean\"",
+                  "          },",
+                  "          \"products\": {",
+                  "            \"type\": \"array\",",
+                  "            \"minItems\": 1,",
+                  "            \"items\": {",
+                  "              \"type\": \"object\",",
+                  "              \"required\": [",
+                  "                \"id\",",
+                  "                \"name\",",
+                  "                \"price\",",
+                  "                \"quantity\",",
+                  "                \"total\"",
+                  "              ],",
+                  "              \"properties\": {",
+                  "                \"id\": {",
+                  "                  \"type\": \"integer\"",
+                  "                },",
+                  "                \"name\": {",
+                  "                  \"type\": \"string\"",
+                  "                },",
+                  "                \"price\": {",
+                  "                  \"type\": \"number\"",
+                  "                },",
+                  "                \"quantity\": {",
+                  "                  \"type\": \"integer\"",
+                  "                },",
+                  "                \"total\": {",
+                  "                  \"type\": \"number\"",
+                  "                }",
+                  "              }",
+                  "            }",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "const order = pm.response.json().data.find(o => o.orderId === pm.environment.get('orderId'));",
+                  "pm.test('My order is in the history', () => pm.expect(order).to.exist);",
+                  "pm.test('Total is products plus delivery', () => {",
+                  "  const expected = 2 * Number(pm.environment.get('productPrice')) + Number(pm.environment.get('deliveryPrice'));",
+                  "  pm.expect(order.totalPrice).to.be.closeTo(expected, 0.001);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/order-history",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "order-history"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-12 Track the order",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"array\",",
+                  "      \"minItems\": 1,",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"orderId\",",
+                  "          \"totalPrice\",",
+                  "          \"deliveryPrice\",",
+                  "          \"delivered\",",
+                  "          \"products\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"orderId\": {",
+                  "            \"type\": \"string\"",
+                  "          },",
+                  "          \"totalPrice\": {",
+                  "            \"type\": \"number\"",
+                  "          },",
+                  "          \"deliveryPrice\": {",
+                  "            \"type\": \"number\"",
+                  "          },",
+                  "          \"delivered\": {",
+                  "            \"type\": \"boolean\"",
+                  "          },",
+                  "          \"products\": {",
+                  "            \"type\": \"array\",",
+                  "            \"minItems\": 1,",
+                  "            \"items\": {",
+                  "              \"type\": \"object\",",
+                  "              \"required\": [",
+                  "                \"id\",",
+                  "                \"name\",",
+                  "                \"price\",",
+                  "                \"quantity\",",
+                  "                \"total\"",
+                  "              ],",
+                  "              \"properties\": {",
+                  "                \"id\": {",
+                  "                  \"type\": \"integer\"",
+                  "                },",
+                  "                \"name\": {",
+                  "                  \"type\": \"string\"",
+                  "                },",
+                  "                \"price\": {",
+                  "                  \"type\": \"number\"",
+                  "                },",
+                  "                \"quantity\": {",
+                  "                  \"type\": \"integer\"",
+                  "                },",
+                  "                \"total\": {",
+                  "                  \"type\": \"number\"",
+                  "                }",
+                  "              }",
+                  "            }",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.test('It is my order', () => pm.expect(pm.response.json().data[0].orderId).to.eql(pm.environment.get('orderId')));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/track-order/{{orderId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "track-order",
+                "{{orderId}}"
+              ]
+            },
+            "description": "**Risk:** An order disappears after payment\n\n**ISTQB technique:** State transition testing\n\n**Why:** Shown on the confirmation page.\n\n**Expected:** 200 and the same order"
+          },
+          "response": []
+        }
+      ],
+      "description": "Valid input, in the order a customer would do it. Technique: equivalence partitioning (valid partitions) and state transition testing."
+    },
+    {
+      "name": "2. Negative tests",
+      "item": [
+        {
+          "name": "TC-API-13 Wrong password is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));",
+                  "pm.test('Shows a clear message', () => pm.expect(pm.response.text()).to.include('Invalid email or password'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{emailA}}\",\n  \"password\": \"wrong-password\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rest/user/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "user",
+                "login"
+              ]
+            },
+            "description": "**Risk:** Customers can't register or log in\n\n**ISTQB technique:** Equivalence partitioning (invalid partition)\n\n**Why:** Right email, wrong password.\n\n**Expected:** 401 and no token"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-14 Unknown email is refused with the same message",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));",
+                  "pm.test('Shows the same message', () => pm.expect(pm.response.text()).to.include('Invalid email or password'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"unknown-{{emailA}}\",\n  \"password\": \"{{passwordA}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rest/user/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "user",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-15 Email that is already registered is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 400', () => pm.response.to.have.status(400));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{emailA}}\",\n  \"password\": \"{{passwordA}}\",\n  \"passwordRepeat\": \"{{passwordA}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-16 Invalid email is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"not-an-email-{{$randomInt}}\",\n  \"password\": \"Pw!12345678\",\n  \"passwordRepeat\": \"Pw!12345678\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-17 Product that does not exist is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ProductId\": 999999,\n  \"BasketId\": \"{{basketIdA}}\",\n  \"quantity\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-18 Address with missing fields is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Customer A\",\n  \"country\": \"South Africa\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Addresss/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Addresss",
+                ""
+              ]
+            },
+            "description": "**Risk:** A customer can't complete an order\n\n**ISTQB technique:** Equivalence partitioning (invalid partition)\n\n**Why:** An order cannot be delivered without a street or city.\n\n**Expected:** A 4xx error"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-19 Ordering with an empty basket is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"orderDetails\": {\n    \"paymentId\": \"{{cardIdA}}\",\n    \"addressId\": \"{{addressIdA}}\",\n    \"deliveryMethodId\": \"{{deliveryId}}\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rest/basket/{{basketIdA}}/checkout",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "basket",
+                "{{basketIdA}}",
+                "checkout"
+              ]
+            },
+            "description": "**Risk:** A customer can't complete an order\n\n**ISTQB technique:** State transition testing (invalid transition: empty basket > ordered)\n\n**Why:** The basket is empty after the first order, so there is nothing to buy.\n\n**Expected:** A 4xx error, and no order number"
+          },
+          "response": []
+        }
+      ],
+      "description": "Invalid input that should be refused with a clear 4xx error, never 500. Technique: equivalence partitioning (invalid partitions)."
+    },
+    {
+      "name": "3. Boundary",
+      "item": [
+        {
+          "name": "TC-API-20 Password of 4 characters is refused (just below the minimum)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"short-{{$randomUUID}}@example.com\",\n  \"password\": \"aB1!\",\n  \"passwordRepeat\": \"aB1!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-21 Password of 5 characters is accepted (minimum)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"email\",",
+                  "        \"role\",",
+                  "        \"isActive\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"email\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"role\": {",
+                  "          \"const\": \"customer\"",
+                  "        },",
+                  "        \"isActive\": {",
+                  "          \"type\": \"boolean\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"min-{{$randomUUID}}@example.com\",\n  \"password\": \"aB1!x\",\n  \"passwordRepeat\": \"aB1!x\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-22 Password of 40 characters is accepted (maximum)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"email\",",
+                  "        \"role\",",
+                  "        \"isActive\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"email\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"role\": {",
+                  "          \"const\": \"customer\"",
+                  "        },",
+                  "        \"isActive\": {",
+                  "          \"type\": \"boolean\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"max-{{$randomUUID}}@example.com\",\n  \"password\": \"aB1!xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\n  \"passwordRepeat\": \"aB1!xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-23 Password of 41 characters is refused (just above the maximum)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"long-{{$randomUUID}}@example.com\",\n  \"password\": \"aB1!xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\n  \"passwordRepeat\": \"aB1!xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Users",
+                ""
+              ]
+            },
+            "description": "**Risk:** Customers can't register or log in\n\n**ISTQB technique:** Boundary value analysis\n\n**Why:** The first value above the limit.\n\n**Expected:** A 4xx error"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-24 Quantity of 1 is accepted (minimum)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"ProductId\",",
+                  "        \"quantity\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"ProductId\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"quantity\": {",
+                  "          \"type\": \"integer\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.environment.set('itemIdA', pm.response.json().data.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ProductId\": 1,\n  \"BasketId\": \"{{basketIdA}}\",\n  \"quantity\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                ""
+              ]
+            },
+            "description": "**Risk:** Basket contents or total is wrong\n\n**ISTQB technique:** Boundary value analysis\n\n**Why:** The lowest valid quantity. Also creates the item used by the next three tests.\n\n**Expected:** 200"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-25 Quantity of 0 is refused (just below the minimum)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/{{itemIdA}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                "{{itemIdA}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-26 Quantity of -1 is refused (below the minimum)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": -1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/{{itemIdA}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                "{{itemIdA}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-27 Quantity above the stock is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": 100000\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/{{itemIdA}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                "{{itemIdA}}"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "description": "Values on and just outside the limits. Technique: boundary value analysis."
+    },
+    {
+      "name": "4. Authentication",
+      "item": [
+        {
+          "name": "TC-API-28 Basket without a token is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/basket/{{basketIdA}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "basket",
+                "{{basketIdA}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-29 Saving an address without a token is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Nobody\",\n  \"mobileNum\": 821234567,\n  \"zipCode\": \"2000\",\n  \"streetAddress\": \"1 Test Street\",\n  \"city\": \"Johannesburg\",\n  \"state\": \"Gauteng\",\n  \"country\": \"South Africa\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Addresss/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Addresss",
+                ""
+              ]
+            },
+            "description": "**Risk:** Personal data leaks (POPIA)\n\n**ISTQB technique:** Equivalence partitioning (invalid partition: no token)\n\n**Why:** Personal data must belong to a known customer.\n\n**Expected:** 401"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-30 Order history without a token is refused",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/order-history",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "order-history"
+              ]
+            },
+            "description": "**Risk:** Personal data leaks (POPIA)\n\n**ISTQB technique:** Equivalence partitioning (invalid partition: no token)\n\n**Why:** 401 means \"please log in\". 500 means the server broke.\n\n**Expected:** 401"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-31 A made-up token is refused",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.variables.set('fakeToken', 'this-is-not-a-real-token');"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{fakeToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/basket/{{basketIdA}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "basket",
+                "{{basketIdA}}"
+              ]
+            },
+            "description": "**Risk:** Personal data leaks (POPIA)\n\n**ISTQB technique:** Error guessing\n\n**Why:** Someone could try to guess or fake a token.\n\n**Expected:** 401"
+          },
+          "response": []
+        }
+      ],
+      "description": "Who are you? Requests without a valid login should be refused."
+    },
+    {
+      "name": "5. Authorization",
+      "item": [
+        {
+          "name": "Setup - Register customer B",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// A new, random customer every run",
+                  "const id = pm.variables.replaceIn('{{$randomUUID}}');",
+                  "pm.environment.set('emailB', `user-${id}@example.com`);",
+                  "pm.environment.set('passwordB', `Pw!${id.slice(0, 12)}`);"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"email\",",
+                  "        \"role\",",
+                  "        \"isActive\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"email\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"role\": {",
+                  "          \"const\": \"customer\"",
+                  "        },",
+                  "        \"isActive\": {",
+                  "          \"type\": \"boolean\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{emailB}}\",\n  \"password\": \"{{passwordB}}\",\n  \"passwordRepeat\": \"{{passwordB}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Users",
+                ""
+              ]
+            },
+            "description": "**Risk:** Someone sees or changes another customer's data\n\n**ISTQB technique:** Precondition\n\n**Why:** A second customer whose data A should never reach.\n\n**Expected:** 201"
+          },
+          "response": []
+        },
+        {
+          "name": "Setup - Log in as customer B",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"authentication\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"authentication\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"token\",",
+                  "        \"bid\",",
+                  "        \"umail\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"token\": {",
+                  "          \"type\": \"string\",",
+                  "          \"minLength\": 1",
+                  "        },",
+                  "        \"bid\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"umail\": {",
+                  "          \"type\": \"string\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "const auth = pm.response.json().authentication;",
+                  "pm.environment.set('tokenB', auth.token);",
+                  "pm.environment.set('basketIdB', auth.bid);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{emailB}}\",\n  \"password\": \"{{passwordB}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rest/user/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "user",
+                "login"
+              ]
+            },
+            "description": "**Risk:** Someone sees or changes another customer's data\n\n**ISTQB technique:** Precondition\n\n**Why:** Saves customer B's token and basket number.\n\n**Expected:** 200"
+          },
+          "response": []
+        },
+        {
+          "name": "Setup - Customer B adds a product",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"ProductId\",",
+                  "        \"quantity\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"ProductId\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"quantity\": {",
+                  "          \"type\": \"integer\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.environment.set('itemIdB', pm.response.json().data.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenB}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ProductId\": 1,\n  \"BasketId\": \"{{basketIdB}}\",\n  \"quantity\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Setup - Customer B saves an address",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"success\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"id\",",
+                  "        \"UserId\",",
+                  "        \"fullName\",",
+                  "        \"mobileNum\",",
+                  "        \"zipCode\",",
+                  "        \"streetAddress\",",
+                  "        \"city\",",
+                  "        \"country\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"id\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"UserId\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"fullName\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"mobileNum\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"zipCode\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"streetAddress\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"city\": {",
+                  "          \"type\": \"string\"",
+                  "        },",
+                  "        \"country\": {",
+                  "          \"type\": \"string\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.environment.set('addressIdB', pm.response.json().data.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenB}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Customer B\",\n  \"mobileNum\": 821234567,\n  \"zipCode\": \"2000\",\n  \"streetAddress\": \"99 Private Road\",\n  \"city\": \"Johannesburg\",\n  \"state\": \"Gauteng\",\n  \"country\": \"South Africa\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/Addresss/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Addresss",
+                ""
+              ]
+            },
+            "description": "**Risk:** Someone sees or changes another customer's data\n\n**ISTQB technique:** Precondition\n\n**Why:** Personal data belonging to B.\n\n**Expected:** 201"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-32 Customer A cannot view customer B's basket",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/basket/{{basketIdB}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "basket",
+                "{{basketIdB}}"
+              ]
+            },
+            "description": "**Risk:** Someone sees or changes another customer's data\n\n**ISTQB technique:** Error guessing\n\n**Why:** Basket numbers are easy to guess: just change the number.\n\n**Expected:** 401, 403 or 404"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-33 Customer A cannot view customer B's address",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "pm.test(\"None of customer B's details are returned\", () => pm.expect(pm.response.text()).to.not.include('99 Private Road'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Addresss/{{addressIdB}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Addresss",
+                "{{addressIdB}}"
+              ]
+            },
+            "description": "**Risk:** Personal data leaks (POPIA)\n\n**ISTQB technique:** Error guessing\n\n**Why:** A home address is personal information.\n\n**Expected:** A 4xx error, and none of B's details"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-34 Customer A cannot add to customer B's basket",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ProductId\": 6,\n  \"BasketId\": \"{{basketIdB}}\",\n  \"quantity\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                ""
+              ]
+            },
+            "description": "**Risk:** Someone sees or changes another customer's data\n\n**ISTQB technique:** Error guessing\n\n**Why:** Could make B pay for something they did not choose.\n\n**Expected:** 401, 403 or 404"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-35 Customer A cannot change customer B's basket",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity\": 3\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/BasketItems/{{itemIdB}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BasketItems",
+                "{{itemIdB}}"
+              ]
+            },
+            "description": "**Risk:** Someone sees or changes another customer's data\n\n**ISTQB technique:** Error guessing\n\n**Why:** Could change what B is charged.\n\n**Expected:** 401, 403 or 404"
+          },
+          "response": []
+        }
+      ],
+      "description": "What are you allowed to see? Customer A tries to reach customer B's data. Technique: error guessing."
+    },
+    {
+      "name": "6. Sensitive data",
+      "item": [
+        {
+          "name": "TC-API-36 Login token does not contain the password",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"authentication\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"authentication\": {",
+                  "      \"type\": \"object\",",
+                  "      \"required\": [",
+                  "        \"token\",",
+                  "        \"bid\",",
+                  "        \"umail\"",
+                  "      ],",
+                  "      \"properties\": {",
+                  "        \"token\": {",
+                  "          \"type\": \"string\",",
+                  "          \"minLength\": 1",
+                  "        },",
+                  "        \"bid\": {",
+                  "          \"type\": \"integer\"",
+                  "        },",
+                  "        \"umail\": {",
+                  "          \"type\": \"string\"",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.test('Token has no password in it', () => {",
+                  "  const middle = pm.response.json().authentication.token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');",
+                  "  const decode = require('atob');",
+                  "  pm.expect(decode(middle)).to.not.include('\"password\"');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{emailA}}\",\n  \"password\": \"{{passwordA}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rest/user/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "user",
+                "login"
+              ]
+            },
+            "description": "**Risk:** Personal data leaks (POPIA)\n\n**ISTQB technique:** Error guessing\n\n**Why:** Anyone can read what is inside this type of token (a JWT), so it must not hold secrets.\n\n**Expected:** 200, and no password in the token"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-37 Logout response does not contain the password",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Response is JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"id\",",
+                  "    \"email\",",
+                  "    \"lastLoginIp\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"id\": {",
+                  "      \"type\": \"integer\"",
+                  "    },",
+                  "    \"email\": {",
+                  "      \"type\": \"string\"",
+                  "    },",
+                  "    \"lastLoginIp\": {",
+                  "      \"type\": \"string\"",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));",
+                  "pm.test('Response has no password field', () => pm.expect(pm.response.json()).to.not.have.property('password'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/rest/saveLoginIp",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "saveLoginIp"
+              ]
+            },
+            "description": "**Risk:** Personal data leaks (POPIA)\n\n**ISTQB technique:** Error guessing\n\n**Why:** The website calls this when a customer logs out.\n\n**Expected:** 200, and no password field"
+          },
+          "response": []
+        }
+      ],
+      "description": "Does the shop send back more than it should? Technique: error guessing."
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "key": "emailA",
+      "value": ""
+    },
+    {
+      "key": "passwordA",
+      "value": ""
+    },
+    {
+      "key": "tokenA",
+      "value": ""
+    },
+    {
+      "key": "basketIdA",
+      "value": ""
+    },
+    {
+      "key": "itemIdA",
+      "value": ""
+    },
+    {
+      "key": "cardIdA",
+      "value": ""
+    },
+    {
+      "key": "deliveryId",
+      "value": ""
+    },
+    {
+      "key": "addressIdA",
+      "value": ""
+    },
+    {
+      "key": "orderId",
+      "value": ""
+    },
+    {
+      "key": "fakeToken",
+      "value": ""
+    },
+    {
+      "key": "emailB",
+      "value": ""
+    },
+    {
+      "key": "passwordB",
+      "value": ""
+    },
+    {
+      "key": "tokenB",
+      "value": ""
+    },
+    {
+      "key": "basketIdB",
+      "value": ""
+    }
+  ]
+}
