@@ -42,6 +42,10 @@ jobs:
           --reporters cli,junit
           --reporter-junit-export reports/newman.xml
 
+      - name: Run code-based API tests
+        if: always()
+        run: npx playwright test
+
       - name: Save the results
         if: always()
         uses: actions/upload-artifact@v4
