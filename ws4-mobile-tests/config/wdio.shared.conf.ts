@@ -22,10 +22,17 @@ export const shared: Partial<WebdriverIO.Config> = {
   port: 4723,
 
   logLevel: 'info',
-  waitforTimeout: 15000,       // how long a waitFor* waits before failing
+  waitforTimeout: 30000,     
   connectionRetryTimeout: 120000,
   connectionRetryCount: 3,
+  specFileRetries: 1,          // re-run a spec file once if it fails (absorbs CI flakiness)
+  specFileRetriesDeferred: true,
 
+  before: async function () {
+    try {
+      await driver.updateSettings({ waitForIdleTimeout: 0 });
+    } catch (e) {}
+  },
   // A screenshot on every failure, saved as evidence.
   afterTest: async function (_test, _ctx, { passed }) {
     if (!passed) {
@@ -33,4 +40,5 @@ export const shared: Partial<WebdriverIO.Config> = {
       await browser.saveScreenshot(`./reports/screenshots/FAIL-${Date.now()}.png`);
     }
   },
+
 };

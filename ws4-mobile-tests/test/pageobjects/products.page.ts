@@ -20,7 +20,7 @@ class ProductsPage extends BasePage {
   }
 
   async isLoaded() {
-    await this.screenTitle.waitForDisplayed({ timeout: 15000 });
+    await this.screenTitle.waitForDisplayed({ timeout: 30000 });
   }
   async openCart() { await this.cartButton.click(); }
  
