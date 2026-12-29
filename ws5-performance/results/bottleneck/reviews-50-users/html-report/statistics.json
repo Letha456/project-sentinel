@@ -1,0 +1,34 @@
+{
+  "Bottleneck - Product reviews" : {
+    "transaction" : "Bottleneck - Product reviews",
+    "sampleCount" : 5445,
+    "errorCount" : 509,
+    "errorPct" : 9.348025,
+    "meanResTime" : 271.6352617079886,
+    "medianResTime" : 141.0,
+    "minResTime" : 9.0,
+    "maxResTime" : 8809.0,
+    "pct1ResTime" : 356.0,
+    "pct2ResTime" : 766.6999999999998,
+    "pct3ResTime" : 1780.6199999999944,
+    "throughput" : 163.04836053301392,
+    "receivedKBytesPerSec" : 144.4472647477167,
+    "sentKBytesPerSec" : 20.785297200179667
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 5445,
+    "errorCount" : 509,
+    "errorPct" : 9.348025,
+    "meanResTime" : 271.6352617079886,
+    "medianResTime" : 141.0,
+    "minResTime" : 9.0,
+    "maxResTime" : 8809.0,
+    "pct1ResTime" : 356.0,
+    "pct2ResTime" : 766.6999999999998,
+    "pct3ResTime" : 1780.6199999999944,
+    "throughput" : 163.04836053301392,
+    "receivedKBytesPerSec" : 144.4472647477167,
+    "sentKBytesPerSec" : 20.785297200179667
+  }
+}
