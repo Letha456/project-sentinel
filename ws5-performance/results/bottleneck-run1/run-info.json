@@ -1,0 +1,85 @@
+{
+  "test": "bottleneck",
+  "shopVersion": "20.5.0",
+  "finished": "2026-12-29T09:38:45.082Z",
+  "computer": "Intel(R) Core(TM) Ultra 7 355, 8 logical processors, 15 GB memory, win32",
+  "stages": [
+    {
+      "name": "full-list-1-users",
+      "users": 1,
+      "plan": "urg-bottleneck.jmx",
+      "props": {
+        "users": 1,
+        "duration": 30,
+        "label": "Full product list",
+        "query": ""
+      }
+    },
+    {
+      "name": "full-list-5-users",
+      "users": 5,
+      "plan": "urg-bottleneck.jmx",
+      "props": {
+        "users": 5,
+        "duration": 30,
+        "label": "Full product list",
+        "query": ""
+      }
+    },
+    {
+      "name": "full-list-10-users",
+      "users": 10,
+      "plan": "urg-bottleneck.jmx",
+      "props": {
+        "users": 10,
+        "duration": 30,
+        "label": "Full product list",
+        "query": ""
+      }
+    },
+    {
+      "name": "full-list-25-users",
+      "users": 25,
+      "plan": "urg-bottleneck.jmx",
+      "props": {
+        "users": 25,
+        "duration": 30,
+        "label": "Full product list",
+        "query": ""
+      }
+    },
+    {
+      "name": "full-list-50-users",
+      "users": 50,
+      "plan": "urg-bottleneck.jmx",
+      "props": {
+        "users": 50,
+        "duration": 30,
+        "label": "Full product list",
+        "query": ""
+      }
+    },
+    {
+      "name": "one-product-50-users",
+      "users": 50,
+      "plan": "urg-bottleneck.jmx",
+      "props": {
+        "users": 50,
+        "duration": 30,
+        "label": "One product only",
+        "query": "banana"
+      }
+    },
+    {
+      "name": "reviews-50-users",
+      "users": 50,
+      "plan": "urg-bottleneck.jmx",
+      "props": {
+        "users": 50,
+        "duration": 30,
+        "label": "Product reviews",
+        "path": "/rest/products/1/reviews"
+      }
+    }
+  ]
+}

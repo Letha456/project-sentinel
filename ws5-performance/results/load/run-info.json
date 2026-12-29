@@ -1,0 +1,23 @@
+{
+  "test": "load",
+  "shopVersion": "20.5.0",
+  "finished": "2026-12-29T00:11:47.076Z",
+  "computer": "Intel(R) Core(TM) Ultra 7 355, 8 logical processors, 15 GB memory, win32",
+  "stages": [
+    {
+      "name": "50-users",
+      "users": 50,
+      "props": {
+        "think_min": 10000,
+        "think_range": 10000,
+        "sessions_per_minute": 0.1818,
+        "browse_users": 30,
+        "search_users": 10,
+        "basket_users": 6,
+        "checkout_users": 4,
+        "rampup": 60,
+        "duration": 1200
+      }
+    }
+  ]
+}

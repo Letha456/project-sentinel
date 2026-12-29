@@ -1,0 +1,34 @@
+{
+  "Bottleneck - One product only" : {
+    "transaction" : "Bottleneck - One product only",
+    "sampleCount" : 2782,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 533.8666427030928,
+    "medianResTime" : 526.0,
+    "minResTime" : 59.0,
+    "maxResTime" : 738.0,
+    "pct1ResTime" : 613.7000000000003,
+    "pct2ResTime" : 639.8499999999999,
+    "pct3ResTime" : 710.3400000000001,
+    "throughput" : 91.73646376046956,
+    "receivedKBytesPerSec" : 80.0902330096287,
+    "sentKBytesPerSec" : 13.169199387489282
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 2782,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 533.8666427030928,
+    "medianResTime" : 526.0,
+    "minResTime" : 59.0,
+    "maxResTime" : 738.0,
+    "pct1ResTime" : 613.7000000000003,
+    "pct2ResTime" : 639.8499999999999,
+    "pct3ResTime" : 710.3400000000001,
+    "throughput" : 91.73646376046956,
+    "receivedKBytesPerSec" : 80.0902330096287,
+    "sentKBytesPerSec" : 13.169199387489282
+  }
+}

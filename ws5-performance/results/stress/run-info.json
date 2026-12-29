@@ -1,0 +1,83 @@
+{
+  "test": "stress",
+  "shopVersion": "20.5.0",
+  "finished": "2026-12-28T23:30:25.749Z",
+  "computer": "Intel(R) Core(TM) Ultra 7 355, 8 logical processors, 15 GB memory, win32",
+  "stages": [
+    {
+      "name": "50-users",
+      "users": 50,
+      "props": {
+        "think_min": 10000,
+        "think_range": 10000,
+        "sessions_per_minute": 0.1818,
+        "browse_users": 30,
+        "search_users": 10,
+        "basket_users": 6,
+        "checkout_users": 4,
+        "rampup": 60,
+        "duration": 360
+      }
+    },
+    {
+      "name": "100-users",
+      "users": 100,
+      "props": {
+        "think_min": 10000,
+        "think_range": 10000,
+        "sessions_per_minute": 0.1818,
+        "browse_users": 60,
+        "search_users": 20,
+        "basket_users": 12,
+        "checkout_users": 8,
+        "rampup": 60,
+        "duration": 360
+      }
+    },
+    {
+      "name": "150-users",
+      "users": 150,
+      "props": {
+        "think_min": 10000,
+        "think_range": 10000,
+        "sessions_per_minute": 0.1818,
+        "browse_users": 90,
+        "search_users": 30,
+        "basket_users": 18,
+        "checkout_users": 12,
+        "rampup": 60,
+        "duration": 360
+      }
+    },
+    {
+      "name": "200-users",
+      "users": 200,
+      "props": {
+        "think_min": 10000,
+        "think_range": 10000,
+        "sessions_per_minute": 0.1818,
+        "browse_users": 120,
+        "search_users": 40,
+        "basket_users": 24,
+        "checkout_users": 16,
+        "rampup": 60,
+        "duration": 360
+      }
+    },
+    {
+      "name": "400-users",
+      "users": 400,
+      "props": {
+        "think_min": 10000,
+        "think_range": 10000,
+        "sessions_per_minute": 0.1818,
+        "browse_users": 240,
+        "search_users": 80,
+        "basket_users": 48,
+        "checkout_users": 32,
+        "rampup": 60,
+        "duration": 360
+      }
+    }
+  ]
+}

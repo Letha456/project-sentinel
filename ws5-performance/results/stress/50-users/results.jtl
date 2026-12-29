@@ -1,0 +1,1060 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798498784468,88,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,7,13,http://localhost:3000/rest/products/search?q=,87,0,52
+1798498788727,36,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,9,16,http://localhost:3000/rest/products/search?q=,36,0,3
+1798498789418,30,Browse - View all products,200,OK,Search customers (Thread Group) 2-1,text,true,,27356,173,4,18,http://localhost:3000/rest/products/search?q=,29,0,3
+1798498790123,40,Log in,200,OK,Checkout customers (Thread Group) 4-1,text,true,,1193,242,2,18,http://localhost:3000/rest/user/login,39,0,6
+1798498790683,35,Log in,200,OK,Basket customers (Thread Group) 3-1,text,true,,1193,242,2,18,http://localhost:3000/rest/user/login,35,0,3
+1798498790979,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,10,18,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498794063,36,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,12,21,http://localhost:3000/rest/products/search?q=,36,0,3
+1798498795338,30,Browse - View all products,200,OK,Search customers (Thread Group) 2-2,text,true,,27356,173,5,23,http://localhost:3000/rest/products/search?q=,29,0,3
+1798498795350,81,Log in,200,OK,Basket customers (Thread Group) 3-2,text,true,,1193,242,3,23,http://localhost:3000/rest/user/login,81,0,4
+1798498795779,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,13,23,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498796215,26,Browse - View all products,200,OK,Search customers (Thread Group) 2-3,text,true,,27356,173,5,23,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498796354,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,13,23,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498798973,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,14,24,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498799925,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,15,25,http://localhost:3000/rest/products/search?q=,29,0,3
+1798498800129,71,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-1,text,true,,8020,164,15,25,http://localhost:3000/api/Quantitys/,71,0,4
+1798498800426,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,15,25,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498801227,80,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-4,text,true,,8020,164,16,29,http://localhost:3000/api/Quantitys/,79,0,3
+1798498801387,29,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-1,text,true,,27356,173,3,29,http://localhost:3000/rest/products/search?q=,29,0,2
+1798498802645,37,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,16,29,http://localhost:3000/rest/products/search?q=,36,0,3
+1798498804338,80,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-3,text,true,,8020,164,17,30,http://localhost:3000/api/Quantitys/,80,0,3
+1798498805186,27,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,20760,178,6,31,http://localhost:3000/rest/products/search?q=juice,27,0,3
+1798498806240,31,Log in,200,OK,Checkout customers (Thread Group) 4-2,text,true,,1193,242,3,31,http://localhost:3000/rest/user/login,31,0,2
+1798498806274,48,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,18,31,http://localhost:3000/rest/products/search?q=,47,0,3
+1798498807015,32,Browse - View all products,200,OK,Search customers (Thread Group) 2-5,text,true,,27356,173,6,31,http://localhost:3000/rest/products/search?q=,31,0,3
+1798498807861,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,2008,178,7,33,http://localhost:3000/rest/products/search?q=apple,24,0,3
+1798498808811,63,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-6,text,true,,8020,164,19,33,http://localhost:3000/api/Quantitys/,62,0,3
+1798498809050,30,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,4,33,http://localhost:3000/rest/products/search?q=,29,0,3
+1798498809064,70,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,894,179,7,33,http://localhost:3000/rest/products/search?q=banana,70,0,4
+1798498809207,31,Browse - View all products,200,OK,Search customers (Thread Group) 2-4,text,true,,27356,173,7,34,http://localhost:3000/rest/products/search?q=,29,0,2
+1798498809373,56,Log in,200,OK,Basket customers (Thread Group) 3-3,text,true,,1195,242,4,34,http://localhost:3000/rest/user/login,56,0,4
+1798498809344,122,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-2,text,true,,8020,164,20,34,http://localhost:3000/api/Quantitys/,122,0,2
+1798498809968,34,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,20,34,http://localhost:3000/rest/products/search?q=,33,0,3
+1798498810479,69,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-9,text,true,,8020,164,20,34,http://localhost:3000/api/Quantitys/,68,0,3
+1798498811701,68,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-5,text,true,,8020,164,21,36,http://localhost:3000/api/Quantitys/,68,0,3
+1798498812000,65,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-8,text,true,,8020,164,21,36,http://localhost:3000/api/Quantitys/,65,0,3
+1798498812169,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,21,36,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498812398,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,21,36,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498812612,33,Log in,200,OK,Checkout customers (Thread Group) 4-3,text,true,,1195,242,3,36,http://localhost:3000/rest/user/login,33,0,2
+1798498813010,44,Browse - View all products,200,OK,Search customers (Thread Group) 2-6,text,true,,27356,173,7,36,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498813493,28,Browse - View all products,200,OK,Basket customers (Thread Group) 3-2,text,true,,27356,173,5,38,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498814453,30,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,576,174,22,38,http://localhost:3000/rest/products/30/reviews,30,0,3
+1798498814906,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,22,38,http://localhost:3000/rest/products/search?q=,27,0,5
+1798498816233,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,23,39,http://localhost:3000/rest/products/search?q=,28,0,5
+1798498817124,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,23,40,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498817268,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,418,174,24,41,http://localhost:3000/rest/products/21/reviews,26,0,2
+1798498817627,16,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,889,178,8,41,http://localhost:3000/rest/products/search?q=lemon,16,0,2
+1798498817725,17,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,566,174,24,41,http://localhost:3000/rest/products/22/reviews,17,0,3
+1798498817828,42,Log in,200,OK,Basket customers (Thread Group) 3-4,text,true,,1195,242,5,41,http://localhost:3000/rest/user/login,42,0,3
+1798498817839,101,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-10,text,true,,8020,164,24,41,http://localhost:3000/api/Quantitys/,101,0,4
+1798498819013,74,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-7,text,true,,8020,164,24,41,http://localhost:3000/api/Quantitys/,73,0,2
+1798498819836,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,1384,178,9,43,http://localhost:3000/rest/products/search?q=shirt,24,0,3
+1798498820534,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,25,43,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498820536,40,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,173,5,43,http://localhost:3000/rest/products/5/reviews,40,0,2
+1798498820608,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,418,173,25,43,http://localhost:3000/rest/products/8/reviews,26,0,4
+1798498820661,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,418,173,25,43,http://localhost:3000/rest/products/9/reviews,26,0,3
+1798498821122,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-1,text,true,,418,174,4,43,http://localhost:3000/rest/products/28/reviews,22,0,3
+1798498821780,25,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,418,174,9,45,http://localhost:3000/rest/products/16/reviews,25,0,3
+1798498821840,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,26,45,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498821880,16,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,174,9,45,http://localhost:3000/rest/products/11/reviews,16,0,2
+1798498822130,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,26,45,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498822219,27,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,574,173,9,45,http://localhost:3000/rest/products/3/reviews,27,0,3
+1798498822331,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,418,174,26,45,http://localhost:3000/rest/products/26/reviews,22,0,3
+1798498822835,29,Browse - View all products,200,OK,Search customers (Thread Group) 2-7,text,true,,27356,173,9,45,http://localhost:3000/rest/products/search?q=,29,0,2
+1798498823084,74,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-14,text,true,,8020,164,26,45,http://localhost:3000/api/Quantitys/,73,0,3
+1798498824559,68,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-11,text,true,,8020,164,27,46,http://localhost:3000/api/Quantitys/,68,0,3
+1798498824664,26,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-3,text,true,,27356,173,4,46,http://localhost:3000/rest/products/search?q=,26,0,5
+1798498824809,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,27,46,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498825139,63,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-12,text,true,,8020,164,28,47,http://localhost:3000/api/Quantitys/,62,0,3
+1798498825956,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,418,174,28,48,http://localhost:3000/rest/products/26/reviews,22,0,3
+1798498826000,28,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-2,text,true,,27356,173,4,48,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498826180,43,Log in,200,OK,Basket customers (Thread Group) 3-5,text,true,,1195,242,6,48,http://localhost:3000/rest/user/login,42,0,4
+1798498826275,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,28,48,http://localhost:3000/rest/products/search?q=,14,0,1
+1798498826645,73,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-15,text,true,,8020,164,28,48,http://localhost:3000/api/Quantitys/,73,0,3
+1798498827360,26,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-2,text,true,,576,174,6,49,http://localhost:3000/rest/products/30/reviews,26,0,6
+1798498827829,25,Browse - View all products,200,OK,Basket customers (Thread Group) 3-3,text,true,,27356,173,6,49,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498827876,28,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,573,173,10,49,http://localhost:3000/rest/products/2/reviews,28,0,4
+1798498828284,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,29,49,http://localhost:3000/rest/products/search?q=,27,0,2
+1798498828379,41,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-13,text,true,,8020,164,29,49,http://localhost:3000/api/Quantitys/,40,0,3
+1798498828478,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,29,49,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498828971,28,Browse - View all products,200,OK,Basket customers (Thread Group) 3-4,text,true,,27356,173,6,49,http://localhost:3000/rest/products/search?q=,28,0,4
+1798498830095,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,174,30,50,http://localhost:3000/rest/products/19/reviews,27,0,2
+1798498830129,51,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,51,0,7
+1798498830246,62,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-18,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,62,0,3
+1798498831081,26,Browse - View all products,200,OK,Search customers (Thread Group) 2-8,text,true,,27356,173,10,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498831408,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,418,174,10,50,http://localhost:3000/rest/products/29/reviews,21,0,3
+1798498832460,85,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-16,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,85,0,2
+1798498832885,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498833257,73,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-19,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,73,0,4
+1798498833369,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498833460,25,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,1915,182,10,50,http://localhost:3000/rest/products/search?q=raspberry,25,0,4
+1798498833509,37,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,36,0,3
+1798498833631,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498833845,28,Browse - View all products,200,OK,Search customers (Thread Group) 2-9,text,true,,27356,173,10,50,http://localhost:3000/rest/products/search?q=,28,0,2
+1798498834353,67,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-17,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,66,0,3
+1798498834514,36,Log in,200,OK,Checkout customers (Thread Group) 4-4,text,true,,1195,242,4,50,http://localhost:3000/rest/user/login,36,0,3
+1798498835267,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498835276,80,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,80,0,3
+1798498835312,79,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,79,0,4
+1798498835449,43,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-20,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,42,0,2
+1798498835803,57,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,56,0,3
+1798498835787,113,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-22,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,113,0,3
+1798498836234,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,27,0,3
+1798498836267,42,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,42,0,3
+1798498836332,35,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,174,30,50,http://localhost:3000/rest/products/14/reviews,35,0,2
+1798498836332,53,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-1,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,53,0,2
+1798498836648,25,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-2,text,true,,418,174,4,50,http://localhost:3000/rest/products/16/reviews,24,0,4
+1798498837128,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,23,0,2
+1798498837231,20,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,919,179,10,50,http://localhost:3000/rest/products/search?q=hoodie,19,0,2
+1798498837310,16,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,16,0,2
+1798498837484,28,Log in,200,OK,Basket customers (Thread Group) 3-6,text,true,,1198,243,6,50,http://localhost:3000/rest/user/login,28,0,2
+1798498839394,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498839628,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,566,174,30,50,http://localhost:3000/rest/products/22/reviews,23,0,2
+1798498840173,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,30,0,3
+1798498840749,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498840926,39,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,13945,178,10,50,http://localhost:3000/rest/products/search?q=owasp,39,0,3
+1798498841169,28,Browse - View all products,200,OK,Basket customers (Thread Group) 3-5,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498841368,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,22,0,2
+1798498841816,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,22,0,2
+1798498843156,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498843238,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,23,0,3
+1798498843429,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-3,text,true,,418,174,4,50,http://localhost:3000/rest/products/18/reviews,23,0,3
+1798498843804,26,Browse - View all products,200,OK,Search customers (Thread Group) 2-10,text,true,,27356,173,10,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498844463,25,Browse - View all products,200,OK,Basket customers (Thread Group) 3-2,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498844794,64,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-25,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,64,0,3
+1798498845169,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,26,0,4
+1798498845483,18,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-4,text,true,,574,173,6,50,http://localhost:3000/rest/products/3/reviews,18,0,3
+1798498845548,16,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-3,text,true,,418,174,6,50,http://localhost:3000/rest/products/16/reviews,16,0,3
+1798498845615,17,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,16,0,2
+1798498845659,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,16,0,3
+1798498846240,26,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,173,6,50,http://localhost:3000/rest/products/4/reviews,26,0,3
+1798498846343,16,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,889,178,10,50,http://localhost:3000/rest/products/search?q=lemon,16,0,2
+1798498846862,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,597,174,30,50,http://localhost:3000/rest/products/17/reviews,21,0,3
+1798498847134,68,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-21,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,67,0,2
+1798498847235,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498847585,16,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,418,174,10,50,http://localhost:3000/rest/products/14/reviews,16,0,2
+1798498847749,13,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,20760,178,10,50,http://localhost:3000/rest/products/search?q=juice,13,0,3
+1798498847760,13,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,597,174,30,50,http://localhost:3000/rest/products/17/reviews,13,0,2
+1798498847821,9,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,566,174,10,50,http://localhost:3000/rest/products/22/reviews,9,0,2
+1798498847865,11,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-4,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,11,0,2
+1798498847911,12,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,12,0,3
+1798498848057,21,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,894,179,10,50,http://localhost:3000/rest/products/search?q=banana,21,0,2
+1798498848111,34,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,34,0,10
+1798498848307,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,573,173,30,50,http://localhost:3000/rest/products/2/reviews,23,0,2
+1798498848808,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498849256,19,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,576,174,10,50,http://localhost:3000/rest/products/30/reviews,19,0,3
+1798498849905,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,418,174,30,50,http://localhost:3000/rest/products/21/reviews,23,0,2
+1798498850064,25,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-2,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498850152,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,174,10,50,http://localhost:3000/rest/products/10/reviews,24,0,2
+1798498850960,66,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-24,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,66,0,3
+1798498851010,31,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,2008,178,10,50,http://localhost:3000/rest/products/search?q=apple,31,0,2
+1798498851088,25,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,418,174,10,50,http://localhost:3000/rest/products/21/reviews,25,0,2
+1798498852143,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,418,174,30,50,http://localhost:3000/rest/products/12/reviews,24,0,2
+1798498852201,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,418,174,30,50,http://localhost:3000/rest/products/18/reviews,26,0,4
+1798498852314,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498852422,71,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-26,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,70,0,2
+1798498852487,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,566,174,30,50,http://localhost:3000/rest/products/22/reviews,26,0,3
+1798498852633,32,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,573,173,30,50,http://localhost:3000/rest/products/2/reviews,31,0,3
+1798498852635,84,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,84,0,3
+1798498852784,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,573,173,30,50,http://localhost:3000/rest/products/2/reviews,25,0,3
+1798498852833,61,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-23,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,61,0,2
+1798498854138,29,Browse - View all products,200,OK,Basket customers (Thread Group) 3-6,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,29,0,3
+1798498854571,22,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-1,text,true,,418,173,4,50,http://localhost:3000/rest/products/7/reviews,22,0,2
+1798498855947,75,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-27,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,75,0,3
+1798498855991,35,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,35,0,3
+1798498856031,92,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-29,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,92,0,3
+1798498856345,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,3
+1798498856485,71,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-28,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,70,0,3
+1798498856796,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,597,174,30,50,http://localhost:3000/rest/products/17/reviews,21,0,2
+1798498857001,28,Browse - View all products,200,OK,Basket customers (Thread Group) 3-3,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498857814,16,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,418,174,10,50,http://localhost:3000/rest/products/21/reviews,16,0,3
+1798498857945,43,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,43,0,3
+1798498858555,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,22,0,2
+1798498858672,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,418,173,30,50,http://localhost:3000/rest/products/4/reviews,21,0,3
+1798498858834,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,23,0,3
+1798498858946,24,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498859100,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,24,0,3
+1798498859477,24,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-3,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798498859608,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,23,0,3
+1798498859655,31,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-5,text,true,,418,174,6,50,http://localhost:3000/rest/products/25/reviews,31,0,3
+1798498861148,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498861179,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,576,174,10,50,http://localhost:3000/rest/products/30/reviews,23,0,2
+1798498861354,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798498861393,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,574,173,10,50,http://localhost:3000/rest/products/3/reviews,21,0,2
+1798498861630,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498862299,32,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,31,0,5
+1798498862765,64,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-30,text,true,,8020,164,30,50,http://localhost:3000/api/Quantitys/,64,0,4
+1798498862827,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498863032,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,1384,178,10,50,http://localhost:3000/rest/products/search?q=shirt,24,0,4
+1798498863073,44,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,43,0,3
+1798498863506,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,418,173,30,50,http://localhost:3000/rest/products/4/reviews,24,0,2
+1798498863974,22,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-2,text,true,,418,174,6,50,http://localhost:3000/rest/products/29/reviews,22,0,3
+1798498864294,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498864444,25,Browse - View all products,200,OK,Basket customers (Thread Group) 3-4,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498865289,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,573,173,10,50,http://localhost:3000/rest/products/2/reviews,24,0,3
+1798498865941,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798498866029,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-4,text,true,,573,173,4,50,http://localhost:3000/rest/products/2/reviews,23,0,2
+1798498866301,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-2,text,true,,418,174,4,50,http://localhost:3000/rest/products/18/reviews,22,0,3
+1798498866355,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,25,0,3
+1798498866388,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,22,0,2
+1798498866564,23,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,1915,182,10,50,http://localhost:3000/rest/products/search?q=raspberry,23,0,3
+1798498866940,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498867198,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,30,0,6
+1798498867196,44,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,418,173,30,50,http://localhost:3000/rest/products/4/reviews,44,0,5
+1798498867790,10,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-6,text,true,,418,173,6,50,http://localhost:3000/rest/products/4/reviews,10,0,2
+1798498868110,23,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,919,179,10,50,http://localhost:3000/rest/products/search?q=hoodie,23,0,2
+1798498868243,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498868257,34,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-3,text,true,,418,174,6,50,http://localhost:3000/rest/products/16/reviews,34,0,2
+1798498869239,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,174,30,50,http://localhost:3000/rest/products/12/reviews,23,0,2
+1798498869660,22,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,174,6,50,http://localhost:3000/rest/products/25/reviews,22,0,3
+1798498869721,31,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,785,173,30,50,http://localhost:3000/rest/products/1/reviews,31,0,3
+1798498869725,77,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,13945,178,10,50,http://localhost:3000/rest/products/search?q=owasp,76,0,4
+1798498869842,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,418,174,30,50,http://localhost:3000/rest/products/16/reviews,13,0,3
+1798498870381,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,418,174,30,50,http://localhost:3000/rest/products/28/reviews,23,0,2
+1798498870656,22,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-3,text,true,,418,173,4,50,http://localhost:3000/rest/products/4/reviews,22,0,2
+1798498870865,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,4
+1798498870986,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,13,0,2
+1798498871165,35,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-1,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498871339,20,Browse - View all products,200,OK,Basket customers (Thread Group) 3-5,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,19,0,2
+1798498871760,15,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,894,179,10,50,http://localhost:3000/rest/products/search?q=banana,15,0,2
+1798498872712,26,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,20760,178,10,50,http://localhost:3000/rest/products/search?q=juice,26,0,3
+1798498872786,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798498873200,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,785,173,10,50,http://localhost:3000/rest/products/1/reviews,22,0,3
+1798498873228,48,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,48,0,6
+1798498873669,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,23,0,3
+1798498873797,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,22,0,5
+1798498874398,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,418,174,10,50,http://localhost:3000/rest/products/18/reviews,23,0,3
+1798498874415,72,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,72,0,3
+1798498874506,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,174,30,50,http://localhost:3000/rest/products/14/reviews,16,0,2
+1798498874914,25,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,418,174,10,50,http://localhost:3000/rest/products/23/reviews,25,0,2
+1798498874943,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,25,0,3
+1798498875173,16,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,16,0,3
+1798498875948,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,3
+1798498876313,21,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,2008,178,10,50,http://localhost:3000/rest/products/search?q=apple,21,0,2
+1798498877317,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,23,0,2
+1798498877760,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,418,174,30,50,http://localhost:3000/rest/products/16/reviews,26,0,5
+1798498878066,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,418,174,30,50,http://localhost:3000/rest/products/25/reviews,20,0,2
+1798498878155,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,30,50,http://localhost:3000/rest/products/12/reviews,22,0,3
+1798498878377,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,574,173,30,50,http://localhost:3000/rest/products/3/reviews,27,0,3
+1798498878507,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,574,173,30,50,http://localhost:3000/rest/products/3/reviews,15,0,2
+1798498879482,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,23,0,3
+1798498879898,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,2
+1798498880055,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,22,0,2
+1798498880088,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,21,0,2
+1798498880180,26,Browse - View all products,200,OK,Basket customers (Thread Group) 3-6,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498881050,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,418,174,30,50,http://localhost:3000/rest/products/28/reviews,22,0,3
+1798498881503,37,Browse - View all products,200,OK,Basket customers (Thread Group) 3-3,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,37,0,3
+1798498881753,17,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,17,0,2
+1798498882062,37,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,37,0,3
+1798498882191,26,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,889,178,10,50,http://localhost:3000/rest/products/search?q=lemon,26,0,3
+1798498882289,22,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-4,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,22,0,3
+1798498882832,35,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-4,text,true,,418,173,6,50,http://localhost:3000/rest/products/5/reviews,35,0,3
+1798498882855,36,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,559,173,10,50,http://localhost:3000/rest/products/6/reviews,36,0,2
+1798498882867,47,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,418,174,10,50,http://localhost:3000/rest/products/24/reviews,47,0,3
+1798498883057,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498883095,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,418,174,30,50,http://localhost:3000/rest/products/14/reviews,27,0,6
+1798498883343,30,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-2,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,30,0,4
+1798498883881,28,Browse - View all products,200,OK,Basket customers (Thread Group) 3-2,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498884141,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,2
+1798498885098,27,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,174,10,50,http://localhost:3000/rest/products/29/reviews,27,0,3
+1798498885192,28,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,28,0,3
+1798498885207,70,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,70,0,4
+1798498886033,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,2
+1798498886049,72,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,1384,178,10,50,http://localhost:3000/rest/products/search?q=shirt,72,0,2
+1798498886201,29,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,418,173,30,50,http://localhost:3000/rest/products/4/reviews,29,0,2
+1798498886217,30,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,30,0,2
+1798498886419,31,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,31,0,2
+1798498886504,35,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,35,0,2
+1798498886845,44,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,43,0,2
+1798498887207,27,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,418,174,10,50,http://localhost:3000/rest/products/18/reviews,27,0,3
+1798498887732,19,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,19,0,3
+1798498888175,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,29,0,3
+1798498888480,26,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-3,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498888606,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,418,174,10,50,http://localhost:3000/rest/products/23/reviews,23,0,2
+1798498888929,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,2
+1798498888974,36,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,35,0,2
+1798498888977,52,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,52,0,2
+1798498889568,22,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,22,0,3
+1798498889722,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,418,173,30,50,http://localhost:3000/rest/products/8/reviews,25,0,2
+1798498889947,22,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-1,text,true,,418,174,4,50,http://localhost:3000/rest/products/14/reviews,22,0,3
+1798498890102,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,29,0,2
+1798498890192,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,23,0,6
+1798498890708,33,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,33,0,5
+1798498891110,23,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-5,text,true,,418,174,6,50,http://localhost:3000/rest/products/21/reviews,23,0,2
+1798498891129,56,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,56,0,3
+1798498891324,20,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,20,0,4
+1798498892026,16,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,16,0,2
+1798498892634,23,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-6,text,true,,418,174,6,50,http://localhost:3000/rest/products/29/reviews,22,0,3
+1798498892693,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,418,174,10,50,http://localhost:3000/rest/products/14/reviews,24,0,2
+1798498893500,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,919,179,10,50,http://localhost:3000/rest/products/search?q=hoodie,24,0,2
+1798498893598,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498894024,22,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-3,text,true,,573,173,6,50,http://localhost:3000/rest/products/2/reviews,22,0,2
+1798498894130,22,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-4,text,true,,418,174,4,50,http://localhost:3000/rest/products/15/reviews,22,0,3
+1798498894228,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498894676,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498894720,51,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,1915,182,10,50,http://localhost:3000/rest/products/search?q=raspberry,51,0,3
+1798498894931,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,23,0,2
+1798498894980,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,418,174,30,50,http://localhost:3000/rest/products/25/reviews,26,0,4
+1798498895363,20,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,20,0,2
+1798498896013,22,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-2,text,true,,418,174,4,50,http://localhost:3000/rest/products/28/reviews,22,0,3
+1798498896526,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,418,173,30,50,http://localhost:3000/rest/products/8/reviews,23,0,3
+1798498896852,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,418,174,10,50,http://localhost:3000/rest/products/18/reviews,21,0,2
+1798498896920,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498896961,27,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,418,174,10,50,http://localhost:3000/rest/products/19/reviews,27,0,3
+1798498897083,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,418,174,10,50,http://localhost:3000/rest/products/23/reviews,22,0,3
+1798498897348,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,566,174,30,50,http://localhost:3000/rest/products/22/reviews,22,0,3
+1798498897896,27,Browse - View all products,200,OK,Basket customers (Thread Group) 3-4,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498898068,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498898628,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498898669,65,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,13945,178,10,50,http://localhost:3000/rest/products/search?q=owasp,65,0,3
+1798498898697,79,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,79,0,3
+1798498899524,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,4
+1798498900070,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,22,0,2
+1798498900250,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498900359,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,2
+1798498900373,25,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,174,6,50,http://localhost:3000/rest/products/26/reviews,25,0,2
+1798498900851,23,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-2,text,true,,574,173,6,50,http://localhost:3000/rest/products/3/reviews,23,0,2
+1798498901917,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498901989,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,418,174,10,50,http://localhost:3000/rest/products/12/reviews,24,0,3
+1798498902028,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,785,173,30,50,http://localhost:3000/rest/products/1/reviews,25,0,3
+1798498902178,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,597,174,30,50,http://localhost:3000/rest/products/17/reviews,22,0,3
+1798498902365,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,2
+1798498902377,60,Browse - View all products,200,OK,Basket customers (Thread Group) 3-5,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,60,0,2
+1798498902429,76,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,76,0,3
+1798498902823,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,785,173,30,50,http://localhost:3000/rest/products/1/reviews,25,0,3
+1798498903210,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,21,0,3
+1798498903438,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,22,0,3
+1798498903474,47,Browse - View all products,200,OK,Basket customers (Thread Group) 3-6,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,47,0,2
+1798498903486,70,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,69,0,2
+1798498903887,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-3,text,true,,559,173,4,50,http://localhost:3000/rest/products/6/reviews,23,0,3
+1798498904573,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,795,174,30,50,http://localhost:3000/rest/products/20/reviews,22,0,2
+1798498904621,29,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,418,174,10,50,http://localhost:3000/rest/products/26/reviews,29,0,3
+1798498904791,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,795,174,30,50,http://localhost:3000/rest/products/20/reviews,21,0,2
+1798498904835,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,174,30,50,http://localhost:3000/rest/products/21/reviews,25,0,3
+1798498904849,55,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,2008,178,10,50,http://localhost:3000/rest/products/search?q=apple,55,0,3
+1798498904933,36,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,20760,178,10,50,http://localhost:3000/rest/products/search?q=juice,36,0,3
+1798498905301,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,4
+1798498906433,23,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-1,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498906699,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,418,174,10,50,http://localhost:3000/rest/products/29/reviews,21,0,2
+1798498906822,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498907038,26,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-2,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498908172,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,21,0,2
+1798498908354,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498908545,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,795,174,30,50,http://localhost:3000/rest/products/20/reviews,21,0,2
+1798498908628,22,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-4,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,22,0,4
+1798498908821,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,22,0,3
+1798498909373,19,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,19,0,2
+1798498910127,23,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,889,178,10,50,http://localhost:3000/rest/products/search?q=lemon,23,0,3
+1798498910132,74,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,74,0,3
+1798498910183,63,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,63,0,3
+1798498910409,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,418,173,30,50,http://localhost:3000/rest/products/4/reviews,21,0,2
+1798498910606,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,22,0,2
+1798498910829,25,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-4,text,true,,418,174,6,50,http://localhost:3000/rest/products/26/reviews,25,0,2
+1798498911424,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,22,0,2
+1798498911484,20,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,894,179,10,50,http://localhost:3000/rest/products/search?q=banana,20,0,2
+1798498911682,20,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,174,10,50,http://localhost:3000/rest/products/18/reviews,20,0,2
+1798498911818,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,418,174,30,50,http://localhost:3000/rest/products/25/reviews,21,0,2
+1798498912140,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,22,0,2
+1798498912179,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,24,0,2
+1798498912894,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498912923,50,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,1384,178,10,50,http://localhost:3000/rest/products/search?q=shirt,50,0,3
+1798498913419,25,Browse - View all products,200,OK,Basket customers (Thread Group) 3-3,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498913997,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,418,174,30,50,http://localhost:3000/rest/products/28/reviews,22,0,2
+1798498914173,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,24,0,2
+1798498914599,30,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,30,0,2
+1798498914673,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498914914,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798498915280,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498915659,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,418,174,10,50,http://localhost:3000/rest/products/23/reviews,24,0,2
+1798498915891,14,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-6,text,true,,566,174,6,50,http://localhost:3000/rest/products/22/reviews,14,0,2
+1798498916563,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,173,30,50,http://localhost:3000/rest/products/7/reviews,21,0,2
+1798498916694,23,Browse - View all products,200,OK,Basket customers (Thread Group) 3-2,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,23,0,3
+1798498916956,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-1,text,true,,574,173,4,50,http://localhost:3000/rest/products/3/reviews,23,0,2
+1798498917335,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,22,0,2
+1798498917394,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498917776,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,22,0,3
+1798498918374,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,418,173,30,50,http://localhost:3000/rest/products/8/reviews,22,0,2
+1798498918717,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,23,0,2
+1798498918960,31,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,31,0,2
+1798498919702,25,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-3,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498919915,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-4,text,true,,418,174,4,50,http://localhost:3000/rest/products/10/reviews,23,0,2
+1798498920342,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,795,174,30,50,http://localhost:3000/rest/products/20/reviews,21,0,2
+1798498920742,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,24,0,2
+1798498920758,23,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-5,text,true,,574,173,6,50,http://localhost:3000/rest/products/3/reviews,23,0,3
+1798498921223,31,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,31,0,3
+1798498921581,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,1915,182,10,50,http://localhost:3000/rest/products/search?q=raspberry,24,0,4
+1798498921659,12,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,597,174,10,50,http://localhost:3000/rest/products/17/reviews,12,0,2
+1798498922253,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498922272,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,418,174,10,50,http://localhost:3000/rest/products/18/reviews,21,0,3
+1798498922657,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,418,174,10,50,http://localhost:3000/rest/products/16/reviews,24,0,2
+1798498922919,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,559,173,10,50,http://localhost:3000/rest/products/6/reviews,22,0,3
+1798498923142,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,4
+1798498923398,29,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,919,179,10,50,http://localhost:3000/rest/products/search?q=hoodie,29,0,3
+1798498923468,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498923560,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498923738,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,24,0,3
+1798498923848,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498923918,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,22,0,2
+1798498924110,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,3
+1798498924430,25,Browse - View all products,200,OK,Basket customers (Thread Group) 3-4,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498924940,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498925343,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,23,0,2
+1798498925436,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-2,text,true,,418,174,4,50,http://localhost:3000/rest/products/19/reviews,23,0,2
+1798498926458,20,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-3,text,true,,418,174,6,50,http://localhost:3000/rest/products/11/reviews,20,0,2
+1798498926862,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498927034,23,Browse - View all products,200,OK,Basket customers (Thread Group) 3-6,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498927504,25,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,20760,178,10,50,http://localhost:3000/rest/products/search?q=juice,24,0,2
+1798498927800,13,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,13,0,2
+1798498927933,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498928011,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,13945,178,10,50,http://localhost:3000/rest/products/search?q=owasp,24,0,3
+1798498928235,22,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,174,6,50,http://localhost:3000/rest/products/11/reviews,22,0,2
+1798498928309,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498928796,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,418,173,30,50,http://localhost:3000/rest/products/8/reviews,25,0,3
+1798498929338,20,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,418,174,10,50,http://localhost:3000/rest/products/25/reviews,20,0,3
+1798498929476,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,22,0,2
+1798498929632,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,418,173,10,50,http://localhost:3000/rest/products/8/reviews,21,0,2
+1798498929940,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498930081,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498930164,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,22,0,2
+1798498930205,37,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,37,0,3
+1798498930258,26,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-2,text,true,,418,174,6,50,http://localhost:3000/rest/products/23/reviews,26,0,3
+1798498930592,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798498930710,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,24,0,2
+1798498931748,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,418,173,30,50,http://localhost:3000/rest/products/7/reviews,16,0,2
+1798498931991,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,21,0,2
+1798498932720,29,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-1,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,29,0,3
+1798498932754,54,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,894,179,10,50,http://localhost:3000/rest/products/search?q=banana,54,0,5
+1798498933097,25,Browse - View all products,200,OK,Basket customers (Thread Group) 3-5,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498933418,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,174,30,50,http://localhost:3000/rest/products/18/reviews,22,0,2
+1798498933915,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498934408,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,597,174,30,50,http://localhost:3000/rest/products/17/reviews,22,0,2
+1798498934654,22,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-3,text,true,,418,174,4,50,http://localhost:3000/rest/products/29/reviews,22,0,3
+1798498935110,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,418,174,30,50,http://localhost:3000/rest/products/25/reviews,22,0,2
+1798498935214,33,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,33,0,3
+1798498935406,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,4
+1798498936630,28,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-4,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498936771,23,Browse - View all products,200,OK,Basket customers (Thread Group) 3-3,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498936794,54,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,1384,178,10,50,http://localhost:3000/rest/products/search?q=shirt,54,0,3
+1798498937142,29,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,29,0,2
+1798498937207,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,418,174,30,50,http://localhost:3000/rest/products/25/reviews,24,0,3
+1798498937436,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,23,0,2
+1798498937845,19,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,30,50,http://localhost:3000/rest/products/14/reviews,19,0,4
+1798498938238,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498938602,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,24,0,2
+1798498938812,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798498939267,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498940149,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,25,0,3
+1798498940354,25,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,2008,178,10,50,http://localhost:3000/rest/products/search?q=apple,25,0,3
+1798498940359,69,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-2,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,69,0,3
+1798498940552,21,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,889,178,10,50,http://localhost:3000/rest/products/search?q=lemon,21,0,2
+1798498940817,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798498940948,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,22,0,2
+1798498940983,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,418,174,10,50,http://localhost:3000/rest/products/27/reviews,24,0,2
+1798498941099,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,574,173,30,50,http://localhost:3000/rest/products/3/reviews,25,0,2
+1798498941620,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498941999,29,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,29,0,2
+1798498942054,32,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,418,174,10,50,http://localhost:3000/rest/products/25/reviews,32,0,3
+1798498942221,29,Browse - View all products,200,OK,Basket customers (Thread Group) 3-2,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,29,0,2
+1798498942281,41,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,41,0,3
+1798498942307,23,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-4,text,true,,418,174,6,50,http://localhost:3000/rest/products/12/reviews,23,0,2
+1798498942476,35,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,418,173,10,50,http://localhost:3000/rest/products/5/reviews,35,0,7
+1798498943274,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,25,0,3
+1798498944038,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498944059,29,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-6,text,true,,418,174,6,50,http://localhost:3000/rest/products/24/reviews,29,0,6
+1798498944297,23,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,23,0,2
+1798498944709,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,597,174,30,50,http://localhost:3000/rest/products/17/reviews,23,0,3
+1798498945046,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,2
+1798498945095,40,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-3,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,40,0,4
+1798498945360,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,25,0,4
+1798498945688,29,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,566,174,10,50,http://localhost:3000/rest/products/22/reviews,29,0,3
+1798498945752,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,27,0,3
+1798498946141,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498946253,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798498946316,20,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-1,text,true,,795,174,4,50,http://localhost:3000/rest/products/20/reviews,20,0,2
+1798498946323,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,24,0,4
+1798498947924,38,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-4,text,true,,418,174,4,50,http://localhost:3000/rest/products/19/reviews,38,0,3
+1798498948114,29,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,29,0,3
+1798498948566,33,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,33,0,3
+1798498948860,35,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,34,0,4
+1798498948937,18,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,18,0,2
+1798498949452,35,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,34,0,3
+1798498950062,34,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,34,0,3
+1798498950164,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,16,0,2
+1798498950227,17,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,17,0,2
+1798498950308,14,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,576,174,10,50,http://localhost:3000/rest/products/30/reviews,14,0,1
+1798498950377,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,15,0,2
+1798498950483,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,15,0,2
+1798498950526,14,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,418,174,10,50,http://localhost:3000/rest/products/19/reviews,14,0,1
+1798498950598,18,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,18,0,2
+1798498951475,26,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-2,text,true,,418,174,4,50,http://localhost:3000/rest/products/24/reviews,26,0,3
+1798498951749,36,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,36,0,2
+1798498951832,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,174,30,50,http://localhost:3000/rest/products/19/reviews,25,0,2
+1798498952433,34,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,418,173,10,50,http://localhost:3000/rest/products/4/reviews,34,0,2
+1798498952637,28,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-3,text,true,,418,174,6,50,http://localhost:3000/rest/products/15/reviews,28,0,2
+1798498952641,62,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-5,text,true,,566,174,6,50,http://localhost:3000/rest/products/22/reviews,61,0,3
+1798498953074,31,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,31,0,3
+1798498953706,40,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,1915,182,10,50,http://localhost:3000/rest/products/search?q=raspberry,40,0,3
+1798498953789,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,13945,178,10,50,http://localhost:3000/rest/products/search?q=owasp,24,0,2
+1798498953994,28,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,28,0,2
+1798498955335,26,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,174,6,50,http://localhost:3000/rest/products/13/reviews,26,0,3
+1798498955429,27,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,418,173,10,50,http://localhost:3000/rest/products/5/reviews,27,0,2
+1798498955437,66,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,66,0,3
+1798498955612,26,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-2,text,true,,418,174,6,50,http://localhost:3000/rest/products/27/reviews,26,0,2
+1798498955942,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498956530,31,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,418,174,30,50,http://localhost:3000/rest/products/19/reviews,31,0,3
+1798498956742,30,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,418,174,10,50,http://localhost:3000/rest/products/27/reviews,30,0,3
+1798498957037,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,21,0,2
+1798498957068,56,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,56,0,3
+1798498957143,61,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,61,0,3
+1798498957244,43,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,919,179,10,50,http://localhost:3000/rest/products/search?q=hoodie,43,0,3
+1798498957366,28,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,566,174,30,50,http://localhost:3000/rest/products/22/reviews,28,0,2
+1798498957778,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,16,0,2
+1798498958822,44,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,418,174,30,50,http://localhost:3000/rest/products/28/reviews,44,0,8
+1798498959002,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,30,0,4
+1798498959555,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498959625,27,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-3,text,true,,418,174,4,50,http://localhost:3000/rest/products/12/reviews,27,0,3
+1798498959782,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498959872,26,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,597,174,10,50,http://localhost:3000/rest/products/17/reviews,26,0,3
+1798498959980,28,Browse - View all products,200,OK,Basket customers (Thread Group) 3-4,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498960511,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,30,0,2
+1798498960659,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498961039,18,Browse - View all products,200,OK,Basket customers (Thread Group) 3-6,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,18,0,2
+1798498961170,36,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-1,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,36,0,2
+1798498961227,20,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,30,50,http://localhost:3000/rest/products/21/reviews,20,0,2
+1798498962136,28,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,418,173,30,50,http://localhost:3000/rest/products/7/reviews,28,0,3
+1798498963238,37,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,37,0,2
+1798498963320,41,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,894,179,10,50,http://localhost:3000/rest/products/search?q=banana,41,0,4
+1798498963535,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498963550,86,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,86,0,2
+1798498963736,23,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-2,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,23,0,3
+1798498963817,13,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,13,0,2
+1798498964161,41,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,41,0,3
+1798498964170,79,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,79,0,4
+1798498964692,37,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,20760,178,10,50,http://localhost:3000/rest/products/search?q=juice,37,0,2
+1798498964890,31,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,889,178,10,50,http://localhost:3000/rest/products/search?q=lemon,31,0,3
+1798498964960,25,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,2008,178,10,50,http://localhost:3000/rest/products/search?q=apple,25,0,3
+1798498965025,33,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,33,0,2
+1798498965406,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498965679,31,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,31,0,5
+1798498965759,38,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,37,0,3
+1798498966091,30,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,30,0,2
+1798498966507,29,Browse - View all products,200,OK,Basket customers (Thread Group) 3-5,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498967041,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,418,174,30,50,http://localhost:3000/rest/products/18/reviews,26,0,3
+1798498967171,30,Browse - View all products,200,OK,Basket customers (Thread Group) 3-3,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,30,0,3
+1798498967452,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498967514,38,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,37,0,3
+1798498967734,16,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-4,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,16,0,2
+1798498967819,21,Browse - View all products,200,OK,Basket customers (Thread Group) 3-2,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,21,0,2
+1798498967987,17,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,418,174,10,50,http://localhost:3000/rest/products/14/reviews,17,0,2
+1798498968048,13,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,418,174,10,50,http://localhost:3000/rest/products/16/reviews,13,0,1
+1798498969569,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,24,0,3
+1798498970218,25,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,1384,178,10,50,http://localhost:3000/rest/products/search?q=shirt,25,0,3
+1798498971055,27,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-3,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498971175,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498971199,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,27,0,3
+1798498971501,24,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-6,text,true,,418,173,6,50,http://localhost:3000/rest/products/8/reviews,24,0,4
+1798498971743,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,418,174,30,50,http://localhost:3000/rest/products/28/reviews,23,0,3
+1798498971973,20,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,20,0,1
+1798498972249,15,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,15,0,1
+1798498972343,13,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,13,0,2
+1798498972365,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,785,173,30,50,http://localhost:3000/rest/products/1/reviews,14,0,2
+1798498973152,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,21,0,2
+1798498973295,18,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,18,0,2
+1798498973483,20,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,418,174,30,50,http://localhost:3000/rest/products/28/reviews,20,0,2
+1798498973760,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798498974096,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,22,0,2
+1798498974671,23,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,23,0,2
+1798498974861,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,418,174,30,50,http://localhost:3000/rest/products/12/reviews,23,0,2
+1798498974928,23,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-4,text,true,,418,173,6,50,http://localhost:3000/rest/products/7/reviews,23,0,3
+1798498975842,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,24,0,3
+1798498976194,19,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,418,174,10,50,http://localhost:3000/rest/products/23/reviews,19,0,3
+1798498976657,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,566,174,10,50,http://localhost:3000/rest/products/22/reviews,23,0,2
+1798498976760,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,30,0,2
+1798498976877,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,23,0,2
+1798498976937,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,418,174,30,50,http://localhost:3000/rest/products/21/reviews,23,0,2
+1798498977065,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,566,174,30,50,http://localhost:3000/rest/products/22/reviews,24,0,3
+1798498977711,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,418,174,30,50,http://localhost:3000/rest/products/25/reviews,15,0,2
+1798498977861,10,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,418,173,30,50,http://localhost:3000/rest/products/4/reviews,10,0,2
+1798498978307,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,418,174,10,50,http://localhost:3000/rest/products/16/reviews,21,0,2
+1798498978348,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,21,0,2
+1798498978690,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,174,10,50,http://localhost:3000/rest/products/25/reviews,24,0,2
+1798498978766,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,2
+1798498980128,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,418,173,10,50,http://localhost:3000/rest/products/9/reviews,24,0,3
+1798498980190,18,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-2,text,true,,418,174,4,50,http://localhost:3000/rest/products/23/reviews,18,0,2
+1798498980260,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798498980304,33,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,919,179,10,50,http://localhost:3000/rest/products/search?q=hoodie,33,0,2
+1798498980357,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,21,0,3
+1798498980553,32,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-1,text,true,,597,174,4,50,http://localhost:3000/rest/products/17/reviews,32,0,2
+1798498980838,34,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,34,0,3
+1798498981131,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798498981521,51,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,50,0,3
+1798498981530,96,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,96,0,4
+1798498981573,87,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,87,0,3
+1798498981707,14,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-3,text,true,,418,174,6,50,http://localhost:3000/rest/products/13/reviews,14,0,2
+1798498981946,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498982049,24,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,566,174,10,50,http://localhost:3000/rest/products/22/reviews,24,0,3
+1798498982209,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,21,0,2
+1798498982363,25,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,1915,182,10,50,http://localhost:3000/rest/products/search?q=raspberry,25,0,3
+1798498982896,31,Browse - View all products,200,OK,Basket customers (Thread Group) 3-6,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,31,0,3
+1798498983737,21,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-5,text,true,,418,173,6,50,http://localhost:3000/rest/products/5/reviews,21,0,2
+1798498985404,24,Browse - View all products,200,OK,Basket customers (Thread Group) 3-4,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798498985474,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498985701,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-4,text,true,,418,174,4,50,http://localhost:3000/rest/products/14/reviews,23,0,2
+1798498985774,23,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-2,text,true,,418,174,6,50,http://localhost:3000/rest/products/11/reviews,23,0,2
+1798498987088,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,418,174,10,50,http://localhost:3000/rest/products/25/reviews,22,0,2
+1798498987252,29,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,29,0,4
+1798498987388,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-3,text,true,,418,174,4,50,http://localhost:3000/rest/products/14/reviews,23,0,2
+1798498987437,28,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,418,174,30,50,http://localhost:3000/rest/products/12/reviews,28,0,2
+1798498987660,22,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,22,0,3
+1798498987672,47,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,47,0,2
+1798498987697,48,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,13945,178,10,50,http://localhost:3000/rest/products/search?q=owasp,48,0,2
+1798498987867,18,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,18,0,3
+1798498988165,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,2
+1798498988442,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,22,0,3
+1798498989041,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,29,0,3
+1798498989047,74,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,74,0,3
+1798498989724,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798498989925,25,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,795,174,10,50,http://localhost:3000/rest/products/20/reviews,25,0,3
+1798498990213,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,2
+1798498990378,24,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,174,6,50,http://localhost:3000/rest/products/28/reviews,24,0,3
+1798498990417,41,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,41,0,3
+1798498990637,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,23,0,2
+1798498990642,72,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,71,0,5
+1798498991125,28,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,2008,178,10,50,http://localhost:3000/rest/products/search?q=apple,28,0,2
+1798498991572,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,30,50,http://localhost:3000/rest/products/10/reviews,22,0,2
+1798498991645,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798498991721,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,418,173,10,50,http://localhost:3000/rest/products/9/reviews,23,0,3
+1798498992329,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,418,174,30,50,http://localhost:3000/rest/products/19/reviews,23,0,2
+1798498992353,50,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,50,0,3
+1798498992487,25,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,418,173,10,50,http://localhost:3000/rest/products/8/reviews,25,0,3
+1798498992526,19,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,19,0,4
+1798498992677,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,566,174,30,50,http://localhost:3000/rest/products/22/reviews,23,0,3
+1798498992769,26,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,894,179,10,50,http://localhost:3000/rest/products/search?q=banana,26,0,2
+1798498992772,68,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,68,0,3
+1798498993311,27,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,889,178,10,50,http://localhost:3000/rest/products/search?q=lemon,26,0,3
+1798498993543,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,4
+1798498994432,26,Browse - View all products,200,OK,Basket customers (Thread Group) 3-3,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498995220,22,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,20760,178,10,50,http://localhost:3000/rest/products/search?q=juice,22,0,2
+1798498995580,40,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,40,0,4
+1798498996373,36,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,36,0,3
+1798498996941,39,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,1384,178,10,50,http://localhost:3000/rest/products/search?q=shirt,39,0,4
+1798498997344,26,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-2,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798498997736,15,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-4,text,true,,597,174,6,50,http://localhost:3000/rest/products/17/reviews,15,0,2
+1798498998038,15,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,15,0,1
+1798498998515,42,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,42,0,2
+1798498998605,40,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,785,173,30,50,http://localhost:3000/rest/products/1/reviews,40,0,3
+1798498999349,40,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,573,173,30,50,http://localhost:3000/rest/products/2/reviews,40,0,2
+1798498999871,69,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,174,30,50,http://localhost:3000/rest/products/29/reviews,69,0,1
+1798498999870,73,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,73,0,2
+1798498999907,49,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,49,0,3
+1798498999982,84,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-1,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,84,0,2
+1798499000319,22,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-6,text,true,,559,173,6,50,http://localhost:3000/rest/products/6/reviews,22,0,2
+1798499000747,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,22,0,2
+1798499000784,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,418,174,30,50,http://localhost:3000/rest/products/21/reviews,25,0,2
+1798499001375,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,418,173,30,50,http://localhost:3000/rest/products/8/reviews,24,0,3
+1798499001463,20,Browse - View all products,200,OK,Basket customers (Thread Group) 3-2,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,20,0,3
+1798499001845,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,23,0,3
+1798499001847,78,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,78,0,2
+1798499002662,32,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,31,0,4
+1798499003230,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798499003370,24,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-4,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,24,0,3
+1798499003526,27,Browse - View all products,200,OK,Basket customers (Thread Group) 3-5,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798499003814,22,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-3,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,22,0,3
+1798499003839,49,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,49,0,2
+1798499004235,18,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,573,173,30,50,http://localhost:3000/rest/products/2/reviews,18,0,2
+1798499004424,28,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,28,0,2
+1798499004426,40,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,576,174,10,50,http://localhost:3000/rest/products/30/reviews,40,0,2
+1798499004730,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,27,0,3
+1798499005333,34,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,34,0,3
+1798499005564,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798499006535,22,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,22,0,3
+1798499007005,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,418,173,30,50,http://localhost:3000/rest/products/9/reviews,25,0,3
+1798499007174,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,418,173,10,50,http://localhost:3000/rest/products/8/reviews,21,0,2
+1798499007387,25,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-3,text,true,,418,174,6,50,http://localhost:3000/rest/products/25/reviews,25,0,3
+1798499007779,13,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,418,174,10,50,http://localhost:3000/rest/products/24/reviews,13,0,1
+1798499007868,22,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,22,0,3
+1798499007923,16,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,174,10,50,http://localhost:3000/rest/products/26/reviews,16,0,4
+1798499008062,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,25,0,2
+1798499008419,25,Browse - View all products,200,OK,Basket customers (Thread Group) 3-4,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798499008556,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,24,0,2
+1798499008597,23,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-2,text,true,,597,174,4,50,http://localhost:3000/rest/products/17/reviews,23,0,3
+1798499008625,31,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,418,174,30,50,http://localhost:3000/rest/products/16/reviews,31,0,4
+1798499008929,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,25,0,3
+1798499009256,15,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,418,174,10,50,http://localhost:3000/rest/products/25/reviews,15,0,1
+1798499009380,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798499009587,29,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,919,179,10,50,http://localhost:3000/rest/products/search?q=hoodie,29,0,2
+1798499009827,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,29,0,3
+1798499009877,42,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,1915,182,10,50,http://localhost:3000/rest/products/search?q=raspberry,42,0,3
+1798499010297,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798499010862,33,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,33,0,2
+1798499011020,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,2
+1798499011139,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,27,0,3
+1798499011791,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798499012651,32,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,32,0,2
+1798499013390,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,4
+1798499013549,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,576,174,10,50,http://localhost:3000/rest/products/30/reviews,22,0,3
+1798499013717,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,30,0,3
+1798499014247,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,576,174,10,50,http://localhost:3000/rest/products/30/reviews,22,0,2
+1798499015055,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798499015121,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798499015810,9,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,9,0,1
+1798499015937,9,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,9,0,2
+1798499016470,10,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,174,30,50,http://localhost:3000/rest/products/12/reviews,10,0,2
+1798499016823,11,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-2,text,true,,418,174,6,50,http://localhost:3000/rest/products/14/reviews,11,0,2
+1798499017177,9,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-4,text,true,,418,174,4,50,http://localhost:3000/rest/products/14/reviews,9,0,1
+1798499017201,11,Browse - View all products,200,OK,Basket customers (Thread Group) 3-6,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,11,0,2
+1798499017483,15,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-1,text,true,,418,174,4,50,http://localhost:3000/rest/products/19/reviews,15,0,2
+1798499017583,16,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,15,0,2
+1798499017906,12,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,418,173,30,50,http://localhost:3000/rest/products/4/reviews,12,0,1
+1798499017905,16,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-3,text,true,,418,173,4,50,http://localhost:3000/rest/products/7/reviews,16,0,2
+1798499018333,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,3
+1798499018393,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,21,0,2
+1798499018537,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,4
+1798499018714,21,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,174,6,50,http://localhost:3000/rest/products/12/reviews,21,0,2
+1798499018829,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,573,173,30,50,http://localhost:3000/rest/products/2/reviews,26,0,3
+1798499018864,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,29,0,4
+1798499019466,25,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,13945,178,10,50,http://localhost:3000/rest/products/search?q=owasp,25,0,2
+1798499019689,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798499019809,18,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,18,0,2
+1798499020222,35,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,35,0,3
+1798499020774,41,Browse - View all products,200,OK,Basket customers (Thread Group) 3-3,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,41,0,4
+1798499021537,89,Basket - Add product,200,OK,Checkout customers (Thread Group) 4-2,text,true,,545,986,4,50,http://localhost:3000/api/BasketItems/,89,0,3
+1798499021570,60,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,60,0,2
+1798499021661,30,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,573,173,10,50,http://localhost:3000/rest/products/2/reviews,30,0,2
+1798499021802,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,23,0,2
+1798499021922,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,29,0,2
+1798499022309,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,566,174,10,50,http://localhost:3000/rest/products/22/reviews,21,0,2
+1798499022736,23,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,889,178,10,50,http://localhost:3000/rest/products/search?q=lemon,23,0,2
+1798499022902,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798499022937,24,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-5,text,true,,418,174,6,50,http://localhost:3000/rest/products/27/reviews,24,0,3
+1798499023086,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,418,174,30,50,http://localhost:3000/rest/products/11/reviews,23,0,2
+1798499024345,17,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,20760,178,10,50,http://localhost:3000/rest/products/search?q=juice,17,0,2
+1798499024458,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,14,0,2
+1798499024625,21,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,1384,178,10,50,http://localhost:3000/rest/products/search?q=shirt,21,0,2
+1798499025098,17,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,2008,178,10,50,http://localhost:3000/rest/products/search?q=apple,17,0,2
+1798499025343,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,418,174,30,50,http://localhost:3000/rest/products/19/reviews,14,0,2
+1798499025669,19,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,418,173,10,50,http://localhost:3000/rest/products/9/reviews,19,0,2
+1798499025933,13,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,785,173,30,50,http://localhost:3000/rest/products/1/reviews,13,0,2
+1798499026034,19,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,418,173,30,50,http://localhost:3000/rest/products/4/reviews,18,0,2
+1798499026045,45,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,894,179,10,50,http://localhost:3000/rest/products/search?q=banana,45,0,1
+1798499026202,20,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,20,0,2
+1798499026503,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,30,50,http://localhost:3000/rest/products/14/reviews,22,0,4
+1798499026763,31,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,31,0,2
+1798499027750,12,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-4,text,true,,418,174,6,50,http://localhost:3000/rest/products/21/reviews,12,0,2
+1798499028471,13,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,13,0,1
+1798499029060,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,795,174,30,50,http://localhost:3000/rest/products/20/reviews,21,0,2
+1798499029494,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798499029556,33,Browse - View all products,200,OK,Basket customers (Thread Group) 3-2,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,33,0,2
+1798499029939,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,2
+1798499030049,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,418,174,30,50,http://localhost:3000/rest/products/29/reviews,23,0,2
+1798499030131,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,21,0,3
+1798499030483,23,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-6,text,true,,418,174,6,50,http://localhost:3000/rest/products/10/reviews,23,0,2
+1798499030550,23,Browse - View all products,200,OK,Checkout customers (Thread Group) 4-4,text,true,,27356,173,4,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798499030647,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,418,173,30,50,http://localhost:3000/rest/products/7/reviews,21,0,2
+1798499031057,14,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,14,0,2
+1798499031372,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,418,173,30,50,http://localhost:3000/rest/products/5/reviews,25,0,2
+1798499031549,24,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-3,text,true,,418,174,6,50,http://localhost:3000/rest/products/14/reviews,24,0,4
+1798499031929,20,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,20,0,2
+1798499031975,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,21,0,3
+1798499032152,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,418,174,30,50,http://localhost:3000/rest/products/10/reviews,22,0,2
+1798499032162,112,Basket - Add product,200,OK,Checkout customers (Thread Group) 4-1,text,true,,546,986,4,50,http://localhost:3000/api/BasketItems/,112,0,3
+1798499032208,70,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,69,0,3
+1798499032448,26,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,418,174,30,50,http://localhost:3000/rest/products/25/reviews,26,0,2
+1798499033216,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,22,0,2
+1798499033395,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,28,0,3
+1798499033847,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,23,0,2
+1798499034198,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,418,174,30,50,http://localhost:3000/rest/products/25/reviews,22,0,2
+1798499034707,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,418,174,30,50,http://localhost:3000/rest/products/23/reviews,25,0,2
+1798499035123,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798499035136,126,Basket - View basket,200,OK,Checkout customers (Thread Group) 4-2,text,true,,1184,919,4,50,http://localhost:3000/rest/basket/9,126,0,2
+1798499035329,24,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,919,179,10,50,http://localhost:3000/rest/products/search?q=hoodie,24,0,2
+1798499035597,25,Browse - View all products,200,OK,Basket customers (Thread Group) 3-5,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798499035662,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,29,0,2
+1798499035674,65,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,65,0,3
+1798499036398,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,418,173,10,50,http://localhost:3000/rest/products/5/reviews,22,0,2
+1798499036866,47,Basket - Add product,200,OK,Basket customers (Thread Group) 3-1,text,true,,546,986,6,50,http://localhost:3000/api/BasketItems/,47,0,2
+1798499037111,72,Basket - Add product,200,OK,Checkout customers (Thread Group) 4-3,text,true,,547,988,4,50,http://localhost:3000/api/BasketItems/,72,0,2
+1798499038006,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,23,0,2
+1798499038310,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798499038436,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,23,0,2
+1798499038790,26,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,418,174,10,50,http://localhost:3000/rest/products/12/reviews,26,0,3
+1798499039124,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,22,0,2
+1798499039330,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,29,0,3
+1798499039621,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,785,173,30,50,http://localhost:3000/rest/products/1/reviews,21,0,2
+1798499039924,31,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,31,0,3
+1798499039932,68,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,68,0,3
+1798499040276,36,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,36,0,8
+1798499040567,22,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-2,text,true,,418,173,6,50,http://localhost:3000/rest/products/9/reviews,22,0,2
+1798499040775,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,30,0,2
+1798499041029,25,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,174,10,50,http://localhost:3000/rest/products/27/reviews,25,0,3
+1798499041850,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,573,173,10,50,http://localhost:3000/rest/products/2/reviews,23,0,2
+1798499041866,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,418,174,10,50,http://localhost:3000/rest/products/18/reviews,22,0,2
+1798499042096,32,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,32,0,2
+1798499042117,25,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,418,174,10,50,http://localhost:3000/rest/products/27/reviews,25,0,3
+1798499042237,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798499042463,57,Basket - Add product,200,OK,Basket customers (Thread Group) 3-3,text,true,,547,988,6,50,http://localhost:3000/api/BasketItems/,57,0,2
+1798499043715,31,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,30,0,2
+1798499043945,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,14,0,2
+1798499044008,13,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,13,0,2
+1798499044183,17,Browse - View all products,200,OK,Basket customers (Thread Group) 3-4,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,17,0,2
+1798499044924,22,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,22,0,2
+1798499045488,22,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,1915,182,10,50,http://localhost:3000/rest/products/search?q=raspberry,22,0,2
+1798499045611,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798499045713,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,559,173,10,50,http://localhost:3000/rest/products/6/reviews,22,0,2
+1798499045859,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,27,0,3
+1798499045992,22,Browse - Open product reviews,200,OK,Checkout customers (Thread Group) 4-4,text,true,,418,174,4,50,http://localhost:3000/rest/products/29/reviews,22,0,2
+1798499046628,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,418,174,30,50,http://localhost:3000/rest/products/24/reviews,24,0,2
+1798499046988,22,Browse - View all products,200,OK,Basket customers (Thread Group) 3-6,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,22,0,2
+1798499047110,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,14,0,2
+1798499047424,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,573,173,30,50,http://localhost:3000/rest/products/2/reviews,16,0,3
+1798499047524,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,21,0,2
+1798499047665,13,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,13,0,2
+1798499048690,19,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-5,text,true,,418,174,6,50,http://localhost:3000/rest/products/25/reviews,19,0,2
+1798499048780,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,173,30,50,http://localhost:3000/rest/products/8/reviews,23,0,2
+1798499048884,38,Basket - View basket,200,OK,Checkout customers (Thread Group) 4-1,text,true,,1138,919,4,50,http://localhost:3000/rest/basket/6,38,0,1
+1798499049002,20,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,418,174,10,50,http://localhost:3000/rest/products/10/reviews,20,0,2
+1798499049206,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,23,0,2
+1798499049754,53,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,13945,178,10,50,http://localhost:3000/rest/products/search?q=owasp,53,0,2
+1798499049832,17,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,17,0,2
+1798499050514,31,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,31,0,3
+1798499050527,70,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,70,0,3
+1798499051207,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798499051832,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,21,0,2
+1798499052086,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,30,50,http://localhost:3000/rest/products/14/reviews,21,0,2
+1798499052307,65,Basket - View basket,200,OK,Checkout customers (Thread Group) 4-3,text,true,,1140,921,4,50,http://localhost:3000/rest/basket/12,65,0,2
+1798499052656,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,559,173,30,50,http://localhost:3000/rest/products/6/reviews,25,0,3
+1798499052974,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,26,0,2
+1798499053195,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798499053755,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,22,0,2
+1798499053831,16,Checkout - Choose address,200,OK,Checkout customers (Thread Group) 4-2,text,true,,680,918,4,50,http://localhost:3000/api/Addresss,16,0,2
+1798499053956,27,Search - Search for a product,200,OK,Search customers (Thread Group) 2-3,text,true,,889,178,10,50,http://localhost:3000/rest/products/search?q=lemon,27,0,6
+1798499054242,20,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,418,174,30,50,http://localhost:3000/rest/products/14/reviews,20,0,2
+1798499054665,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,418,174,30,50,http://localhost:3000/rest/products/28/reviews,22,0,2
+1798499054902,26,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,2008,178,10,50,http://localhost:3000/rest/products/search?q=apple,26,0,2
+1798499055108,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,3
+1798499055407,68,Basket - View basket,200,OK,Basket customers (Thread Group) 3-1,text,true,,1171,919,6,50,http://localhost:3000/rest/basket/7,67,0,3
+1798499055510,42,Basket - View basket,200,OK,Basket customers (Thread Group) 3-3,text,true,,1144,921,6,50,http://localhost:3000/rest/basket/10,42,0,4
+1798499055702,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,574,173,10,50,http://localhost:3000/rest/products/3/reviews,23,0,3
+1798499055922,12,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,418,174,30,50,http://localhost:3000/rest/products/15/reviews,12,0,2
+1798499056148,18,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,418,174,10,50,http://localhost:3000/rest/products/25/reviews,18,0,1
+1798499056270,17,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,17,0,1
+1798499056400,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,418,174,30,50,http://localhost:3000/rest/products/29/reviews,15,0,1
+1798499056854,28,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,20760,178,10,50,http://localhost:3000/rest/products/search?q=juice,28,0,4
+1798499056873,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,16,0,1
+1798499057036,86,Basket - Add product,200,OK,Basket customers (Thread Group) 3-2,text,true,,546,986,6,50,http://localhost:3000/api/BasketItems/,86,0,2
+1798499057404,20,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,19,0,2
+1798499057625,17,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,894,179,10,50,http://localhost:3000/rest/products/search?q=banana,17,0,2
+1798499057657,20,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,20,0,2
+1798499057714,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,15,0,2
+1798499057876,10,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,597,174,30,50,http://localhost:3000/rest/products/17/reviews,10,0,2
+1798499058416,80,Basket - Add product,200,OK,Checkout customers (Thread Group) 4-4,text,true,,547,988,4,50,http://localhost:3000/api/BasketItems/,80,0,2
+1798499058592,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,25,0,1
+1798499059251,24,Browse - View all products,200,OK,Basket customers (Thread Group) 3-5,text,true,,27356,173,6,50,http://localhost:3000/rest/products/search?q=,24,0,2
+1798499059514,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,23,0,2
+1798499059750,15,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,1384,178,10,50,http://localhost:3000/rest/products/search?q=shirt,15,0,2
+1798499060253,13,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,597,174,30,50,http://localhost:3000/rest/products/17/reviews,13,0,1
+1798499060349,18,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,948,176,10,50,http://localhost:3000/rest/products/search?q=mug,18,0,2
+1798499060762,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,418,174,30,50,http://localhost:3000/rest/products/13/reviews,27,0,2
+1798499061001,13,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,418,174,10,50,http://localhost:3000/rest/products/11/reviews,13,0,2
+1798499062004,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,14,0,1
+1798499062289,12,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-4,text,true,,418,173,6,50,http://localhost:3000/rest/products/9/reviews,12,0,1
+1798499062602,13,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-6,text,true,,418,174,6,50,http://localhost:3000/rest/products/23/reviews,13,0,2
+1798499062768,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,418,174,30,50,http://localhost:3000/rest/products/27/reviews,15,0,2
+1798499063788,13,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-4,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,13,0,1
+1798499063797,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,418,174,30,50,http://localhost:3000/rest/products/10/reviews,15,0,2
+1798499065401,13,Checkout - Choose address,200,OK,Checkout customers (Thread Group) 4-1,text,true,,679,918,4,50,http://localhost:3000/api/Addresss,13,0,2
+1798499065541,13,Checkout - Choose address,200,OK,Checkout customers (Thread Group) 4-3,text,true,,680,919,4,50,http://localhost:3000/api/Addresss,13,0,2
+1798499065561,52,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,52,0,2
+1798499065770,20,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,418,174,30,50,http://localhost:3000/rest/products/26/reviews,19,0,2
+1798499066382,33,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,173,10,50,http://localhost:3000/rest/products/7/reviews,33,0,3
+1798499066580,24,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,418,174,30,50,http://localhost:3000/rest/products/19/reviews,24,0,2
+1798499066839,27,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,4475,180,10,50,http://localhost:3000/rest/products/search?q=sticker,27,0,3
+1798499066939,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,418,174,30,50,http://localhost:3000/rest/products/12/reviews,25,0,3
+1798499066963,34,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,34,0,3
+1798499067016,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,576,174,30,50,http://localhost:3000/rest/products/30/reviews,14,0,4
+1798499067087,12,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,418,174,30,50,http://localhost:3000/rest/products/10/reviews,12,0,3
+1798499067055,90,Basket - Remove product,200,OK,Basket customers (Thread Group) 3-1,text,true,,418,946,6,50,http://localhost:3000/api/BasketItems/11,90,0,4
+1798499067091,88,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,30,50,http://localhost:3000/rest/products/search?q=,88,0,2
+1798499067220,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,566,174,30,50,http://localhost:3000/rest/products/22/reviews,23,0,2
+1798499067818,123,Basket - Remove product,200,OK,Basket customers (Thread Group) 3-3,text,true,,418,947,6,50,http://localhost:3000/api/BasketItems/13,123,0,2
+1798499068208,25,Search - Search for a product,200,OK,Search customers (Thread Group) 2-5,text,true,,919,179,10,49,http://localhost:3000/rest/products/search?q=hoodie,25,0,3
+1798499069338,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,29,0,4
+1798499069435,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,418,174,30,49,http://localhost:3000/rest/products/25/reviews,23,0,3
+1798499069688,17,Checkout - Choose card,200,OK,Checkout customers (Thread Group) 4-2,text,true,,523,915,4,49,http://localhost:3000/api/Cards,17,0,3
+1798499070268,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,418,173,30,49,http://localhost:3000/rest/products/8/reviews,21,0,2
+1798499070492,24,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,24,0,2
+1798499070784,26,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,418,174,10,49,http://localhost:3000/rest/products/23/reviews,26,0,2
+1798499070845,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,28,0,2
+1798499071295,21,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,418,173,10,49,http://localhost:3000/rest/products/8/reviews,21,0,2
+1798499071384,17,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,418,174,10,49,http://localhost:3000/rest/products/27/reviews,17,0,3
+1798499071731,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,21,0,3
+1798499071826,83,Basket - View basket,200,OK,Checkout customers (Thread Group) 4-4,text,true,,1389,921,4,49,http://localhost:3000/rest/basket/14,83,0,2
+1798499071843,96,Basket - View basket,200,OK,Basket customers (Thread Group) 3-2,text,true,,1165,919,5,49,http://localhost:3000/rest/basket/8,96,0,3
+1798499071878,63,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,63,0,3
+1798499072094,22,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,13945,178,10,49,http://localhost:3000/rest/products/search?q=owasp,22,0,2
+1798499072652,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,173,30,49,http://localhost:3000/rest/products/8/reviews,22,0,2
+1798499072701,43,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,42,0,4
+1798499072806,22,Search - Search for a product,200,OK,Search customers (Thread Group) 2-1,text,true,,1915,182,10,49,http://localhost:3000/rest/products/search?q=raspberry,22,0,3
+1798499073193,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,26,0,3
+1798499073765,33,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,33,0,4
+1798499073895,20,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-3,text,true,,418,173,10,49,http://localhost:3000/rest/products/4/reviews,19,0,2
+1798499073942,18,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,18,0,3
+1798499074138,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,23,0,2
+1798499074217,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,566,174,30,49,http://localhost:3000/rest/products/22/reviews,21,0,2
+1798499074887,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,25,0,2
+1798499075689,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,29,0,2
+1798499075815,15,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,15,0,2
+1798499075911,32,Basket - Add product,200,OK,Basket customers (Thread Group) 3-4,text,true,,547,988,5,49,http://localhost:3000/api/BasketItems/,32,0,2
+1798499076406,15,Checkout - Choose card,200,OK,Checkout customers (Thread Group) 4-1,text,true,,522,915,4,49,http://localhost:3000/api/Cards,15,0,2
+1798499076450,78,Basket - Add product,200,OK,Basket customers (Thread Group) 3-6,text,true,,548,991,5,49,http://localhost:3000/api/BasketItems/,78,0,2
+1798499077555,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,597,174,10,49,http://localhost:3000/rest/products/17/reviews,22,0,2
+1798499077738,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,173,30,49,http://localhost:3000/rest/products/9/reviews,15,0,1
+1798499077763,27,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,27,0,2
+1798499078520,24,Browse - Open product reviews,200,OK,Basket customers (Thread Group) 3-5,text,true,,418,173,5,49,http://localhost:3000/rest/products/7/reviews,24,0,3
+1798499078584,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,30,49,http://localhost:3000/rest/products/search?q=,25,0,3
+1798499078748,22,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-5,text,true,,418,174,10,49,http://localhost:3000/rest/products/18/reviews,22,0,2
+1798499078856,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-11,text,true,,418,174,30,48,http://localhost:3000/rest/products/24/reviews,16,0,2
+1798499079293,22,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,22,0,2
+1798499079347,23,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,573,173,9,48,http://localhost:3000/rest/products/2/reviews,23,0,3
+1798499079549,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,29,0,2
+1798499081093,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,418,174,30,48,http://localhost:3000/rest/products/14/reviews,21,0,3
+1798499081659,32,Search - Search for a product,200,OK,Search customers (Thread Group) 2-2,text,true,,20760,178,9,48,http://localhost:3000/rest/products/search?q=juice,32,0,3
+1798499081672,68,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,68,0,2
+1798499081878,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,418,174,30,48,http://localhost:3000/rest/products/18/reviews,22,0,3
+1798499081948,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,14,0,1
+1798499082386,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,25,0,2
+1798499082763,22,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,2008,178,9,48,http://localhost:3000/rest/products/search?q=apple,22,0,2
+1798499083068,17,Checkout - Choose address,200,OK,Checkout customers (Thread Group) 4-4,text,true,,680,919,4,48,http://localhost:3000/api/Addresss,17,0,3
+1798499083189,25,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,25,0,3
+1798499083806,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,173,30,48,http://localhost:3000/rest/products/8/reviews,27,0,2
+1798499084326,94,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-7,text,true,,418,173,30,48,http://localhost:3000/rest/products/9/reviews,94,0,4
+1798499084443,8,Checkout - Choose card,200,OK,Checkout customers (Thread Group) 4-3,text,true,,523,916,4,48,http://localhost:3000/api/Cards,8,0,1
+1798499084529,12,Search - Search for a product,200,OK,Search customers (Thread Group) 2-6,text,true,,894,179,9,48,http://localhost:3000/rest/products/search?q=banana,12,0,2
+1798499084616,12,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,12,0,2
+1798499085017,12,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,418,174,30,48,http://localhost:3000/rest/products/12/reviews,12,0,2
+1798499085248,34,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,30,48,http://localhost:3000/rest/products/23/reviews,34,0,4
+1798499085779,33,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,418,174,30,48,http://localhost:3000/rest/products/24/reviews,33,0,4
+1798499085949,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,14,0,2
+1798499085955,38,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,38,0,2
+1798499086610,27,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,597,174,30,48,http://localhost:3000/rest/products/17/reviews,27,0,4
+1798499086627,119,Basket - View basket,200,OK,Basket customers (Thread Group) 3-4,text,true,,1149,921,5,48,http://localhost:3000/rest/basket/11,119,0,3
+1798499086809,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,30,48,http://localhost:3000/rest/products/search?q=,28,0,2
+1798499087021,12,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,559,173,30,48,http://localhost:3000/rest/products/6/reviews,12,0,4
+1798499087094,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-16,text,true,,576,174,30,48,http://localhost:3000/rest/products/30/reviews,16,0,2
+1798499087253,41,Basket - View basket,200,OK,Basket customers (Thread Group) 3-6,text,true,,1304,923,5,48,http://localhost:3000/rest/basket/15,41,0,2
+1798499088473,22,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,785,173,30,48,http://localhost:3000/rest/products/1/reviews,22,0,2
+1798499087659,883,Checkout - Place order,200,OK,Checkout customers (Thread Group) 4-2,text,true,,433,1048,4,48,http://localhost:3000/rest/basket/9/checkout,883,0,2
+1798499088666,17,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,30,47,http://localhost:3000/rest/products/search?q=,16,0,2
+1798499088675,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,576,174,30,47,http://localhost:3000/rest/products/30/reviews,16,0,1
+1798499088695,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-2,text,true,,418,174,30,47,http://localhost:3000/rest/products/11/reviews,14,0,2
+1798499089206,61,Basket - Remove product,200,OK,Basket customers (Thread Group) 3-2,text,true,,418,946,5,47,http://localhost:3000/api/BasketItems/14,61,0,2
+1798499089259,19,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,418,173,9,47,http://localhost:3000/rest/products/4/reviews,19,0,3
+1798499089339,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,418,173,30,47,http://localhost:3000/rest/products/4/reviews,16,0,2
+1798499089671,17,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-1,text,true,,574,173,9,47,http://localhost:3000/rest/products/3/reviews,17,0,2
+1798499090379,13,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,795,174,30,47,http://localhost:3000/rest/products/20/reviews,13,0,1
+1798499090763,128,Checkout - Place order,200,OK,Checkout customers (Thread Group) 4-1,text,true,,433,1046,3,47,http://localhost:3000/rest/basket/6/checkout,128,0,2
+1798499091227,13,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,889,178,9,47,http://localhost:3000/rest/products/search?q=lemon,13,0,2
+1798499091733,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,418,174,30,47,http://localhost:3000/rest/products/16/reviews,16,0,2
+1798499091763,16,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,418,174,30,47,http://localhost:3000/rest/products/11/reviews,16,0,3
+1798499092338,19,Search - Search for a product,200,OK,Search customers (Thread Group) 2-4,text,true,,4475,180,9,47,http://localhost:3000/rest/products/search?q=sticker,19,0,2
+1798499093209,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,418,174,30,47,http://localhost:3000/rest/products/12/reviews,14,0,2
+1798499093392,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-6,text,true,,418,174,30,47,http://localhost:3000/rest/products/27/reviews,15,0,1
+1798499093549,22,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,30,47,http://localhost:3000/rest/products/search?q=,22,0,2
+1798499094125,17,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,418,174,9,47,http://localhost:3000/rest/products/10/reviews,17,0,2
+1798499095169,196,Checkout - Place order,200,OK,Checkout customers (Thread Group) 4-3,text,true,,433,1050,3,47,http://localhost:3000/rest/basket/12/checkout,196,0,2
+1798499095402,29,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,597,174,30,46,http://localhost:3000/rest/products/17/reviews,29,0,2
+1798499095527,19,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,418,174,30,46,http://localhost:3000/rest/products/16/reviews,19,0,1
+1798499096253,42,Basket - Add product,200,OK,Basket customers (Thread Group) 3-5,text,true,,547,988,5,46,http://localhost:3000/api/BasketItems/,42,0,2
+1798499096495,36,Browse - View all products,200,OK,Browse customers (Thread Group) 1-11,text,true,,27356,173,30,46,http://localhost:3000/rest/products/search?q=,35,0,2
+1798499096625,15,Checkout - Choose card,200,OK,Checkout customers (Thread Group) 4-4,text,true,,523,916,2,45,http://localhost:3000/api/Cards,15,0,3
+1798499096665,40,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,29,45,http://localhost:3000/rest/products/search?q=,40,0,2
+1798499097043,34,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,1384,178,9,45,http://localhost:3000/rest/products/search?q=shirt,34,0,3
+1798499098056,40,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,418,173,29,45,http://localhost:3000/rest/products/5/reviews,40,0,2
+1798499098509,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-10,text,true,,27356,173,29,45,http://localhost:3000/rest/products/search?q=,14,0,1
+1798499099565,13,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-1,text,true,,418,174,29,45,http://localhost:3000/rest/products/18/reviews,13,0,2
+1798499099661,13,Browse - View all products,200,OK,Browse customers (Thread Group) 1-16,text,true,,27356,173,29,45,http://localhost:3000/rest/products/search?q=,13,0,2
+1798499099775,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,28,44,http://localhost:3000/rest/products/search?q=,21,0,2
+1798499099845,15,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-6,text,true,,795,174,9,44,http://localhost:3000/rest/products/20/reviews,15,0,2
+1798499100602,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-9,text,true,,418,174,28,43,http://localhost:3000/rest/products/29/reviews,15,0,2
+1798499100553,89,Basket - Remove product,200,OK,Basket customers (Thread Group) 3-4,text,true,,418,947,5,43,http://localhost:3000/api/BasketItems/16,89,0,2
+1798499100794,37,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,37,0,2
+1798499100812,34,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-5,text,true,,418,174,28,42,http://localhost:3000/rest/products/13/reviews,34,0,1
+1798499100812,45,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-2,text,true,,418,174,8,42,http://localhost:3000/rest/products/27/reviews,45,0,1
+1798499101023,19,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,19,0,1
+1798499101331,22,Browse - View all products,200,OK,Browse customers (Thread Group) 1-15,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,22,0,2
+1798499101546,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-3,text,true,,573,173,28,42,http://localhost:3000/rest/products/2/reviews,23,0,2
+1798499102704,31,Browse - View all products,200,OK,Browse customers (Thread Group) 1-8,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,30,0,2
+1798499102723,39,Browse - View all products,200,OK,Browse customers (Thread Group) 1-14,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,39,0,2
+1798499102755,40,Browse - View all products,200,OK,Browse customers (Thread Group) 1-28,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,40,0,1
+1798499102906,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-20,text,true,,418,174,28,42,http://localhost:3000/rest/products/24/reviews,14,0,2
+1798499103256,19,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,19,0,2
+1798499103402,22,Browse - View all products,200,OK,Browse customers (Thread Group) 1-13,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,22,0,2
+1798499103497,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-19,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,14,0,1
+1798499105801,18,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-26,text,true,,418,174,28,42,http://localhost:3000/rest/products/13/reviews,18,0,2
+1798499105962,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,173,28,42,http://localhost:3000/rest/products/8/reviews,15,0,2
+1798499105963,50,Browse - View all products,200,OK,Browse customers (Thread Group) 1-22,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,50,0,1
+1798499106343,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-29,text,true,,27356,173,28,42,http://localhost:3000/rest/products/search?q=,21,0,2
+1798499106518,99,Basket - Remove product,200,OK,Basket customers (Thread Group) 3-6,text,true,,418,949,4,42,http://localhost:3000/api/BasketItems/17,99,0,1
+1798499106862,18,Search - Search for a product,200,OK,Search customers (Thread Group) 2-9,text,true,,919,179,8,41,http://localhost:3000/rest/products/search?q=hoodie,18,0,2
+1798499107044,70,Basket - View basket,200,OK,Basket customers (Thread Group) 3-5,text,true,,1173,921,3,41,http://localhost:3000/rest/basket/13,70,0,2
+1798499107684,15,Browse - View all products,200,OK,Browse customers (Thread Group) 1-17,text,true,,27356,173,28,41,http://localhost:3000/rest/products/search?q=,15,0,2
+1798499107870,13,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,28,41,http://localhost:3000/rest/products/search?q=,13,0,2
+1798499108392,14,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-10,text,true,,418,173,8,41,http://localhost:3000/rest/products/9/reviews,14,0,2
+1798499108536,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-18,text,true,,27356,173,28,41,http://localhost:3000/rest/products/search?q=,21,0,2
+1798499109273,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-30,text,true,,27356,173,28,41,http://localhost:3000/rest/products/search?q=,23,0,2
+1798499109667,23,Browse - View all products,200,OK,Browse customers (Thread Group) 1-25,text,true,,27356,173,28,41,http://localhost:3000/rest/products/search?q=,23,0,2
+1798499110851,10,Search - Search for a product,200,OK,Search customers (Thread Group) 2-8,text,true,,1915,182,8,41,http://localhost:3000/rest/products/search?q=raspberry,10,0,2
+1798499111195,13,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-7,text,true,,418,173,8,41,http://localhost:3000/rest/products/9/reviews,13,0,2
+1798499111218,26,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,28,41,http://localhost:3000/rest/products/search?q=,26,0,1
+1798499111441,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-27,text,true,,418,174,28,41,http://localhost:3000/rest/products/29/reviews,14,0,2
+1798499111592,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,28,41,http://localhost:3000/rest/products/search?q=,14,0,1
+1798499111877,17,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,28,41,http://localhost:3000/rest/products/search?q=,17,0,2
+1798499112143,13,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-4,text,true,,418,173,8,41,http://localhost:3000/rest/products/7/reviews,13,0,1
+1798499112620,99,Checkout - Place order,200,OK,Checkout customers (Thread Group) 4-4,text,true,,433,1050,2,40,http://localhost:3000/rest/basket/14/checkout,99,0,1
+1798499112800,15,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-23,text,true,,418,174,28,39,http://localhost:3000/rest/products/27/reviews,15,0,2
+1798499113061,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-21,text,true,,27356,173,28,39,http://localhost:3000/rest/products/search?q=,14,0,1
+1798499113308,14,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-10,text,true,,418,174,28,39,http://localhost:3000/rest/products/29/reviews,14,0,2
+1798499114819,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-2,text,true,,27356,173,27,38,http://localhost:3000/rest/products/search?q=,13,0,1
+1798499114939,14,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,27,38,http://localhost:3000/rest/products/search?q=,13,0,1
+1798499115461,26,Log in,200,OK,Basket customers (Thread Group) 3-1,text,true,,1198,243,3,38,http://localhost:3000/rest/user/login,26,0,3
+1798499116510,21,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-12,text,true,,418,174,27,38,http://localhost:3000/rest/products/11/reviews,21,0,3
+1798499116979,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-15,text,true,,418,174,27,38,http://localhost:3000/rest/products/18/reviews,23,0,2
+1798499118263,48,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-22,text,true,,574,173,26,37,http://localhost:3000/rest/products/3/reviews,48,0,4
+1798499118325,32,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-8,text,true,,418,173,25,36,http://localhost:3000/rest/products/5/reviews,32,0,4
+1798499118588,42,Log in,200,OK,Checkout customers (Thread Group) 4-1,text,true,,1198,243,1,35,http://localhost:3000/rest/user/login,42,0,2
+1798499118827,43,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-28,text,true,,418,174,24,34,http://localhost:3000/rest/products/18/reviews,43,0,3
+1798499119410,34,Browse - View all products,200,OK,Search customers (Thread Group) 2-1,text,true,,27356,173,7,33,http://localhost:3000/rest/products/search?q=,34,0,3
+1798499119537,35,Browse - View all products,200,OK,Browse customers (Thread Group) 1-24,text,true,,27356,173,23,32,http://localhost:3000/rest/products/search?q=,35,0,3
+1798499119730,31,Browse - View all products,200,OK,Browse customers (Thread Group) 1-26,text,true,,27356,173,23,32,http://localhost:3000/rest/products/search?q=,31,0,2
+1798499120158,31,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-14,text,true,,418,173,22,31,http://localhost:3000/rest/products/5/reviews,31,0,2
+1798499120428,71,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-17,text,true,,418,173,21,30,http://localhost:3000/rest/products/7/reviews,71,0,2
+1798499120812,32,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-13,text,true,,418,174,20,29,http://localhost:3000/rest/products/11/reviews,32,0,2
+1798499121282,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-20,text,true,,27356,173,19,28,http://localhost:3000/rest/products/search?q=,29,0,2
+1798499121953,35,Browse - View all products,200,OK,Search customers (Thread Group) 2-2,text,true,,27356,173,6,27,http://localhost:3000/rest/products/search?q=,35,0,2
+1798499122719,142,Basket - Remove product,200,OK,Basket customers (Thread Group) 3-5,text,true,,418,947,3,26,http://localhost:3000/api/BasketItems/18,142,0,3
+1798499122933,33,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-19,text,true,,418,174,18,25,http://localhost:3000/rest/products/12/reviews,33,0,3
+1798499123004,30,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-8,text,true,,418,174,5,24,http://localhost:3000/rest/products/18/reviews,30,0,2
+1798499123158,34,Search - Search for a product,200,OK,Search customers (Thread Group) 2-7,text,true,,2008,178,4,23,http://localhost:3000/rest/products/search?q=apple,34,0,2
+1798499123225,51,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-21,text,true,,559,173,17,22,http://localhost:3000/rest/products/6/reviews,51,0,4
+1798499123820,36,Search - Open product reviews,200,OK,Search customers (Thread Group) 2-9,text,true,,418,173,3,21,http://localhost:3000/rest/products/8/reviews,36,0,2
+1798499124009,31,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-29,text,true,,418,174,16,20,http://localhost:3000/rest/products/11/reviews,30,0,3
+1798499124240,28,Search - Search for a product,200,OK,Search customers (Thread Group) 2-10,text,true,,20760,178,2,19,http://localhost:3000/rest/products/search?q=juice,28,0,2
+1798499124879,35,Browse - View all products,200,OK,Browse customers (Thread Group) 1-23,text,true,,27356,173,15,18,http://localhost:3000/rest/products/search?q=,35,0,3
+1798499124951,34,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-25,text,true,,418,174,14,17,http://localhost:3000/rest/products/28/reviews,34,0,3
+1798499125322,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-4,text,true,,27356,173,13,16,http://localhost:3000/rest/products/search?q=,28,0,2
+1798499125481,28,Browse - View all products,200,OK,Search customers (Thread Group) 2-3,text,true,,27356,173,1,15,http://localhost:3000/rest/products/search?q=,28,0,2
+1798499126344,28,Browse - View all products,200,OK,Basket customers (Thread Group) 3-1,text,true,,27356,173,2,14,http://localhost:3000/rest/products/search?q=,28,0,2
+1798499126532,29,Browse - View all products,200,OK,Browse customers (Thread Group) 1-27,text,true,,27356,173,12,13,http://localhost:3000/rest/products/search?q=,28,0,2
+1798499128216,36,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-18,text,true,,418,174,11,12,http://localhost:3000/rest/products/25/reviews,36,0,2
+1798499128590,39,Browse - View all products,200,OK,Browse customers (Thread Group) 1-7,text,true,,27356,173,10,11,http://localhost:3000/rest/products/search?q=,39,0,2
+1798499129167,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-6,text,true,,27356,173,9,10,http://localhost:3000/rest/products/search?q=,30,0,2
+1798499129213,25,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-30,text,true,,418,174,8,9,http://localhost:3000/rest/products/15/reviews,25,0,3
+1798499129392,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-1,text,true,,27356,173,7,8,http://localhost:3000/rest/products/search?q=,21,0,2
+1798499129536,30,Browse - View all products,200,OK,Browse customers (Thread Group) 1-5,text,true,,27356,173,6,7,http://localhost:3000/rest/products/search?q=,30,0,2
+1798499129693,30,Log in,200,OK,Basket customers (Thread Group) 3-2,text,true,,1198,243,1,6,http://localhost:3000/rest/user/login,29,0,2
+1798499130075,66,Browse - View stock levels,200,OK,Browse customers (Thread Group) 1-2,text,true,,8020,164,5,5,http://localhost:3000/api/Quantitys/,66,0,3
+1798499130710,23,Browse - Open product reviews,200,OK,Browse customers (Thread Group) 1-24,text,true,,418,174,4,4,http://localhost:3000/rest/products/23/reviews,23,0,2
+1798499130730,63,Browse - View all products,200,OK,Browse customers (Thread Group) 1-12,text,true,,27356,173,3,3,http://localhost:3000/rest/products/search?q=,63,0,3
+1798499130938,28,Browse - View all products,200,OK,Browse customers (Thread Group) 1-9,text,true,,27356,173,2,2,http://localhost:3000/rest/products/search?q=,28,0,3
+1798499131028,21,Browse - View all products,200,OK,Browse customers (Thread Group) 1-3,text,true,,27356,173,1,1,http://localhost:3000/rest/products/search?q=,21,0,2

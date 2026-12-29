@@ -1,0 +1,30 @@
+{
+  "test": "spike",
+  "shopVersion": "20.5.0",
+  "finished": "2026-12-28T23:46:31.199Z",
+  "computer": "Intel(R) Core(TM) Ultra 7 355, 8 logical processors, 15 GB memory, win32",
+  "stages": [
+    {
+      "name": "20-to-400-users",
+      "users": 400,
+      "props": {
+        "think_min": 10000,
+        "think_range": 10000,
+        "sessions_per_minute": 0.1818,
+        "browse_users": 12,
+        "search_users": 4,
+        "basket_users": 2,
+        "checkout_users": 2,
+        "spike_browse_users": 228,
+        "spike_search_users": 76,
+        "spike_basket_users": 46,
+        "spike_checkout_users": 30,
+        "rampup": 10,
+        "duration": 720,
+        "spike_delay": 180,
+        "spike_rampup": 60,
+        "spike_duration": 180
+      }
+    }
+  ]
+}
