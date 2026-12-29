@@ -1,0 +1,40 @@
+name: Security baseline scan (OWASP ZAP)
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '47 2 * * *'   # nightly, 04:47 South African time
+  workflow_dispatch:
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      juice-shop:
+        image: bkimminich/juice-shop:v20.5.0
+        ports:
+          - 3000:3000
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Wait for Juice Shop
+        run: timeout 120 bash -c 'until curl -sf http://localhost:3000/rest/admin/application-version; do sleep 2; done'
+
+      - name: Run the ZAP baseline scan
+        working-directory: ws6-security
+        run: node zap-scan.mjs baseline
+
+      - name: Save the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zap-baseline-${{ github.run_number }}
+          path: ws6-security/zap
+          retention-days: 30
