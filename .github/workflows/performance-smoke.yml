@@ -31,10 +31,30 @@ jobs:
           distribution: temurin
           java-version: 17
 
+      - name: Reuse JMeter from an earlier run
+        id: jmeter
+        uses: actions/cache@v4
+        with:
+          path: ~/apache-jmeter-5.6.3
+          key: apache-jmeter-5.6.3
+
+      # Tries the main Apache download server first, then the archive.
       - name: Install JMeter
+        if: steps.jmeter.outputs.cache-hit != 'true'
         run: |
-          curl -fsSL https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.tgz | tar -xz -C "$RUNNER_TEMP"
-          echo "JMETER_HOME=$RUNNER_TEMP/apache-jmeter-5.6.3" >> "$GITHUB_ENV"
+          file=apache-jmeter-5.6.3.tgz
+          for site in https://dlcdn.apache.org https://archive.apache.org/dist; do
+            echo "Trying $site"
+            if curl -fsSL --connect-timeout 15 --max-time 180 --retry 2 -o "$RUNNER_TEMP/$file" "$site/jmeter/binaries/$file" \
+              && tar -xzf "$RUNNER_TEMP/$file" -C "$HOME"; then
+              exit 0
+            fi
+          done
+          echo "JMeter could not be downloaded. Run this job again later."
+          exit 1
+
+      - name: Tell the tests where JMeter is
+        run: echo "JMETER_HOME=$HOME/apache-jmeter-5.6.3" >> "$GITHUB_ENV"
 
       - name: Wait for Juice Shop
         run: timeout 120 bash -c 'until curl -sf http://localhost:3000/rest/admin/application-version; do sleep 2; done'
