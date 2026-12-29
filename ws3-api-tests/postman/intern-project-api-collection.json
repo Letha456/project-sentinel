@@ -1164,7 +1164,13 @@
                 "type": "text/javascript",
                 "exec": [
                   "pm.test('Status is 401', () => pm.response.to.have.status(401));",
-                  "pm.test('Shows a clear message', () => pm.expect(pm.response.text()).to.include('Invalid email or password'));"
+                  "pm.test('Shows a clear message', () => pm.expect(pm.response.text()).to.include('Invalid email or password'));",
+                  "// This refusal is plain text or a web page, so the schema checks the text says why",
+                  "const schema = {",
+                  "  \"type\": \"string\",",
+                  "  \"pattern\": \"Invalid email or password\"",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.expect(pm.response.text()).to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1213,7 +1219,13 @@
                 "type": "text/javascript",
                 "exec": [
                   "pm.test('Status is 401', () => pm.response.to.have.status(401));",
-                  "pm.test('Shows the same message', () => pm.expect(pm.response.text()).to.include('Invalid email or password'));"
+                  "pm.test('Shows the same message', () => pm.expect(pm.response.text()).to.include('Invalid email or password'));",
+                  "// This refusal is plain text or a web page, so the schema checks the text says why",
+                  "const schema = {",
+                  "  \"type\": \"string\",",
+                  "  \"pattern\": \"Invalid email or password\"",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.expect(pm.response.text()).to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1260,7 +1272,41 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Status is 400', () => pm.response.to.have.status(400));"
+                  "pm.test('Status is 400', () => pm.response.to.have.status(400));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"message\",",
+                  "    \"errors\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"message\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    },",
+                  "    \"errors\": {",
+                  "      \"type\": \"array\",",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"field\",",
+                  "          \"message\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"field\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          },",
+                  "          \"message\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1307,7 +1353,41 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"message\",",
+                  "    \"errors\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"message\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    },",
+                  "    \"errors\": {",
+                  "      \"type\": \"array\",",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"field\",",
+                  "          \"message\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"field\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          },",
+                  "          \"message\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1354,7 +1434,20 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"error\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"error\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1408,7 +1501,41 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"message\",",
+                  "    \"errors\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"message\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    },",
+                  "    \"errors\": {",
+                  "      \"type\": \"array\",",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"field\",",
+                  "          \"message\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"field\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          },",
+                  "          \"message\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1463,7 +1590,20 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"error\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"error\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1525,7 +1665,41 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"message\",",
+                  "    \"errors\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"message\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    },",
+                  "    \"errors\": {",
+                  "      \"type\": \"array\",",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"field\",",
+                  "          \"message\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"field\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          },",
+                  "          \"message\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1740,7 +1914,41 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"message\",",
+                  "    \"errors\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"message\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    },",
+                  "    \"errors\": {",
+                  "      \"type\": \"array\",",
+                  "      \"items\": {",
+                  "        \"type\": \"object\",",
+                  "        \"required\": [",
+                  "          \"field\",",
+                  "          \"message\"",
+                  "        ],",
+                  "        \"properties\": {",
+                  "          \"field\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          },",
+                  "          \"message\": {",
+                  "            \"type\": \"string\",",
+                  "            \"minLength\": 1",
+                  "          }",
+                  "        }",
+                  "      }",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1877,7 +2085,20 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"error\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"error\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1931,7 +2152,20 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"error\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"error\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -1985,7 +2219,20 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));"
+                  "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"error\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"error\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2045,7 +2292,13 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Status is 401', () => pm.response.to.have.status(401));"
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));",
+                  "// This refusal is plain text or a web page, so the schema checks the text says why",
+                  "const schema = {",
+                  "  \"type\": \"string\",",
+                  "  \"pattern\": \"UnauthorizedError\"",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.expect(pm.response.text()).to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2078,7 +2331,24 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Status is 401', () => pm.response.to.have.status(401));"
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"message\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"error\"",
+                  "    },",
+                  "    \"message\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2126,7 +2396,13 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Status is 401', () => pm.response.to.have.status(401));"
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));",
+                  "// This refusal is plain text or a web page, so the schema checks the text says why",
+                  "const schema = {",
+                  "  \"type\": \"string\",",
+                  "  \"pattern\": \"UnauthorizedError\"",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.expect(pm.response.text()).to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2168,7 +2444,13 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Status is 401', () => pm.response.to.have.status(401));"
+                  "pm.test('Status is 401', () => pm.response.to.have.status(401));",
+                  "// This refusal is plain text or a web page, so the schema checks the text says why",
+                  "const schema = {",
+                  "  \"type\": \"string\",",
+                  "  \"pattern\": \"UnauthorizedError\"",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.expect(pm.response.text()).to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2590,7 +2872,20 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));"
+                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"error\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"error\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2632,7 +2927,24 @@
                 "type": "text/javascript",
                 "exec": [
                   "pm.test('Request is refused with a 4xx error', () => pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 409, 422]));",
-                  "pm.test(\"None of customer B's details are returned\", () => pm.expect(pm.response.text()).to.not.include('99 Private Road'));"
+                  "pm.test(\"None of customer B's details are returned\", () => pm.expect(pm.response.text()).to.not.include('99 Private Road'));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"status\",",
+                  "    \"data\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"status\": {",
+                  "      \"const\": \"error\"",
+                  "    },",
+                  "    \"data\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2673,7 +2985,13 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));"
+                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));",
+                  "// This refusal is plain text or a web page, so the schema checks the text says why",
+                  "const schema = {",
+                  "  \"type\": \"string\",",
+                  "  \"pattern\": \"Invalid BasketId\"",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.expect(pm.response.text()).to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2728,7 +3046,20 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));"
+                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"error\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"error\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
                 ]
               }
             }
@@ -2772,6 +3103,75 @@
               ]
             },
             "description": "**Risk:** Someone sees or changes another customer's data\n\n**ISTQB technique:** Error guessing\n\n**Why:** Could change what B is charged.\n\n**Expected:** 401, 403 or 404"
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-38 Customer A cannot place an order from customer B's basket",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Access is refused (401, 403 or 404)', () => pm.expect(pm.response.code).to.be.oneOf([401, 403, 404]));",
+                  "const schema = {",
+                  "  \"type\": \"object\",",
+                  "  \"required\": [",
+                  "    \"error\"",
+                  "  ],",
+                  "  \"properties\": {",
+                  "    \"error\": {",
+                  "      \"type\": \"string\",",
+                  "      \"minLength\": 1",
+                  "    }",
+                  "  }",
+                  "};",
+                  "pm.test('Response has the right shape (JSON Schema)', () => pm.response.to.have.jsonSchema(schema));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{tokenA}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"orderDetails\": {\n    \"paymentId\": \"{{cardIdA}}\",\n    \"addressId\": \"{{addressIdA}}\",\n    \"deliveryMethodId\": \"{{deliveryId}}\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rest/basket/{{basketIdB}}/checkout",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rest",
+                "basket",
+                "{{basketIdB}}",
+                "checkout"
+              ]
+            },
+            "description": "**Risk:** Someone sees or changes another customer's data\n\n**ISTQB technique:** Error guessing\n\n**Why:** A could check out the products B chose, and empty B's basket.\n\n**Expected:** 401, 403 or 404"
           },
           "response": []
         }

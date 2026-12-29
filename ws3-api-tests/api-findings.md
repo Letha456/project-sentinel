@@ -20,7 +20,7 @@ Because the API has no specification, I used the website as my **test oracle**: 
 |---|---|---|---|---|---|---|
 | D-01 Customer can read another customer's basket | R10 Data exposure | Error guessing | TC-API-32 | `authorization › view B's basket` | Critical | Critical |
 | D-02 Customer can change another customer's basket | R10 Data integrity | Error guessing | TC-API-35 | `authorization › change B's basket` | Critical | Critical |
-| D-03 Customer can order from another customer's basket | R10 Data integrity | Error guessing | — | `authorization › order from B's basket` | Critical | High |
+| D-03 Customer can order from another customer's basket | R10 Data integrity | Error guessing | TC-API-38 | `authorization › order from B's basket` | Critical | High |
 | D-04 Password hash returned in the logout response | PII leak | Error guessing | TC-API-37 | `sensitive data › logout` | High | High |
 | D-05 Password hash embedded in the login token | PII leak | Error guessing | TC-API-36 | `sensitive data › login token` | High | Medium |
 | D-06 Checkout accepts an empty basket | R4 Order integrity | State transition (invalid) | TC-API-19 | `checkout › empty basket` | Medium | High |
@@ -85,7 +85,7 @@ Because the API has no specification, I used the website as my **test oracle**: 
 **Expected:** refused (I expected 403).
 **Actual:** 200 OK. The order is created **under customer A**, and customer B's basket is emptied. In my run, customer A's order history showed the order (`Apple Juice x2, 4.97`) while customer B's history stayed empty, even though the products came from B's basket.
 
-**Business impact:** one customer can check out using another customer's basket contents. I found this with the code suite; it was not in my Postman collection, so it is a defect my code tests caught that the collection missed.
+**Business impact:** one customer can check out using another customer's basket contents. I found this with the code suite. My Postman collection missed it at first, so I added TC-API-38 afterwards to cover it.
 
 ---
 

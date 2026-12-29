@@ -6,14 +6,14 @@ const APPLE_JUICE = 1;
 
 // Customer A is logged in and tries to reach customer B's data. The shop should always refuse.
 test.describe('Authorization', () => {
-  test("Customer A cannot view customer B's basket", knownDefect("A customer can view another customer's basket"), async ({ request, customerA, customerB }) => {
+  test("Customer A cannot view customer B's basket", knownDefect('D-01'), async ({ request, customerA, customerB }) => {
     await addToBasket(request, customerB, APPLE_JUICE, 1);
     const response = await request.get(`/rest/basket/${customerB.basketId}`, { headers: customerA.headers });
 
     await expectResponse(response, 403, errorMessageSchema);
   });
 
-  test("Customer A cannot change customer B's basket", knownDefect("A customer can change another customer's basket"), async ({ request, customerA, customerB }) => {
+  test("Customer A cannot change customer B's basket", knownDefect('D-02'), async ({ request, customerA, customerB }) => {
     const itemOfB = await addToBasket(request, customerB, APPLE_JUICE, 1);
     const response = await request.put(`/api/BasketItems/${itemOfB}`, { headers: customerA.headers, data: { quantity: 3 } });
 
@@ -29,7 +29,7 @@ test.describe('Authorization', () => {
     await expectResponse(response, 401, textContaining('Invalid BasketId'));
   });
 
-  test("Customer A cannot place an order from customer B's basket", async ({ request, customerA, customerB }) => {
+  test("Customer A cannot place an order from customer B's basket", knownDefect('D-03'), async ({ request, customerA, customerB }) => {
     await addToBasket(request, customerB, APPLE_JUICE, 1);
     const orderOfA = await prepareCheckout(request, customerA);
     const response = await request.post(`/rest/basket/${customerB.basketId}/checkout`, { headers: customerA.headers, data: orderOfA });
@@ -48,7 +48,7 @@ test.describe('Authorization', () => {
 });
 
 test.describe('Sensitive data', () => {
-  test('Login token does not contain the password', knownDefect('Login token contains the password hash'), async ({ request, customerA }) => {
+  test('Login token does not contain the password', knownDefect('D-05'), async ({ request, customerA }) => {
     const response = await request.post('/rest/user/login', { data: { email: customerA.email, password: customerA.password } });
 
     const { authentication } = await expectResponse(response, 200, loginSchema);
@@ -56,7 +56,7 @@ test.describe('Sensitive data', () => {
     expect(contents.data).not.toHaveProperty('password');
   });
 
-  test('Logout response does not contain the password', knownDefect('Logout response exposes the password hash'), async ({ request, customerA }) => {
+  test('Logout response does not contain the password', knownDefect('D-04'), async ({ request, customerA }) => {
     const response = await request.get('/rest/saveLoginIp', { headers: customerA.headers });
 
     const body = await expectResponse(response, 200, lastLoginSchema);

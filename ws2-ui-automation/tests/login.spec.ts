@@ -1,7 +1,7 @@
 import { test, expect } from '../testSetUps/testSetUp';
 import { newUser } from '../data/users';
 
-test.describe('Login', () => {
+test.describe('Login', { tag: '@R1' }, () => {
   test('User navigates to the login page from the dashboard', async ({ page, loginPage }) => {
     await loginPage.open();
 

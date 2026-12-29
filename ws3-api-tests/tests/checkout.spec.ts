@@ -30,14 +30,14 @@ test.describe('Checkout', () => {
   });
 
   test.describe('Negative', () => {
-    test('Address without a street or city is refused', knownDefect('Address API saves an address with missing fields'), async ({ request, customerA }) => {
+    test('Address without a street or city is refused', knownDefect('D-10'), async ({ request, customerA }) => {
       const { streetAddress, city, ...incomplete } = address;
       const response = await request.post('/api/Addresss/', { headers: customerA.headers, data: incomplete });
 
       await expectResponse(response, 400, validationErrorSchema);
     });
 
-    test('Ordering with an empty basket is refused', knownDefect('Checkout accepts an order when the basket is empty'), async ({ request, customerA }) => {
+    test('Ordering with an empty basket is refused', knownDefect('D-06'), async ({ request, customerA }) => {
       const order = await prepareCheckout(request, customerA);
       const basket = await request.get(`/rest/basket/${customerA.basketId}`, { headers: customerA.headers });
       expect((await expectResponse(basket, 200, basketSchema)).data.Products).toHaveLength(0);
@@ -55,7 +55,7 @@ test.describe('Checkout', () => {
       await expectResponse(response, 401, unauthorizedSchema);
     });
 
-    test('Order history without a token is refused', knownDefect('Order history returns 500 instead of 401 without a token'), async ({ request }) => {
+    test('Order history without a token is refused', knownDefect('D-11'), async ({ request }) => {
       const response = await request.get('/rest/order-history');
 
       await expectResponse(response, 401, textContaining('UnauthorizedError'));

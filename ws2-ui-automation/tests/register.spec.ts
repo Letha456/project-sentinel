@@ -1,7 +1,7 @@
 import { test, expect } from '../testSetUps/testSetUp';
 import { newUser } from '../data/users';
 
-test.describe('Registration', () => {
+test.describe('Registration', { tag: '@R1' }, () => {
   test('User navigates to the register page from the login page', async ({ page, loginPage, registerPage }) => {
     await loginPage.open();
     await loginPage.registerLink.click();

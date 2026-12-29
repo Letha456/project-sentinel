@@ -17,7 +17,7 @@ test.describe('Basket', () => {
   });
 
   test.describe('Negative', () => {
-    test('Product that does not exist is refused', knownDefect('Adding a non-existent product returns 500 instead of 404'), async ({ request, customerA }) => {
+    test('Product that does not exist is refused', knownDefect('D-11'), async ({ request, customerA }) => {
       const response = await request.post('/api/BasketItems/', {
         headers: customerA.headers,
         data: { ProductId: 999999, BasketId: String(customerA.basketId), quantity: 1 },
@@ -37,7 +37,7 @@ test.describe('Basket', () => {
     });
 
     for (const quantity of [0, -1]) {
-      test(`Quantity of ${quantity} is refused`, knownDefect('Basket accepts a quantity below 1'), async ({ request, customerA }) => {
+      test(`Quantity of ${quantity} is refused`, knownDefect('D-07'), async ({ request, customerA }) => {
         const itemId = await addToBasket(request, customerA, APPLE_JUICE, 1);
         const response = await request.put(`/api/BasketItems/${itemId}`, { headers: customerA.headers, data: { quantity } });
 
