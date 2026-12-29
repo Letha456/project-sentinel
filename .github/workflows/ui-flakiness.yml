@@ -1,0 +1,82 @@
+name: UI flakiness check (20 runs)
+
+# Runs the full UI suite 20 times on the same commit, each time on a fresh machine
+# with a fresh Juice Shop. The last job compares the results and writes the report (D4.3).
+on:
+  workflow_dispatch:
+
+jobs:
+  run:
+    name: Run ${{ matrix.run }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false   # one failing run must not stop the others
+      max-parallel: 5
+      matrix:
+        run: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    services:
+      juice-shop:
+        image: bkimminich/juice-shop:v20.5.0
+        ports:
+          - 3000:3000
+    defaults:
+      run:
+        working-directory: ws2-ui-automation
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: ws2-ui-automation/package-lock.json
+
+      - name: Install packages
+        run: npm ci
+
+      - name: Install browsers
+        run: npx playwright install --with-deps
+
+      - name: Wait for Juice Shop
+        run: timeout 120 bash -c 'until curl -sf http://localhost:3000/rest/admin/application-version; do sleep 2; done'
+
+      - name: Run all tests
+        run: npm test -- --workers=2
+
+      - name: Save the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-${{ matrix.run }}
+          path: ws2-ui-automation/reports/junit.xml
+          retention-days: 30
+
+  report:
+    name: Flakiness report
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: runs
+          pattern: run-*
+
+      - name: Write the report
+        run: |
+          node ws2-ui-automation/scripts/flakiness.mjs runs 20 > flakiness-report.md
+          cat flakiness-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save the report
+        uses: actions/upload-artifact@v4
+        with:
+          name: flakiness-report
+          path: flakiness-report.md
+          retention-days: 90

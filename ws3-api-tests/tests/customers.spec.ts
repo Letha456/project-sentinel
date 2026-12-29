@@ -35,7 +35,7 @@ test.describe('Customers', () => {
       await expectResponse(response, 400, validationErrorSchema);
     });
 
-    test('Invalid email is refused', knownDefect('Registration API accepts an invalid email address'), async ({ request }) => {
+    test('Invalid email is refused', knownDefect('D-09'), async ({ request }) => {
       const { email, password } = newCustomer();
       const response = await request.post('/api/Users/', register(email.replace('@example.com', ''), password));
 
@@ -54,7 +54,7 @@ test.describe('Customers', () => {
     }
 
     for (const length of [4, 41]) {
-      test(`Password of ${length} characters is refused`, knownDefect('Registration API does not enforce the password length'), async ({ request }) => {
+      test(`Password of ${length} characters is refused`, knownDefect('D-08'), async ({ request }) => {
         const response = await request.post('/api/Users/', register(newCustomer().email, 'a'.repeat(length)));
 
         await expectResponse(response, 400, validationErrorSchema);

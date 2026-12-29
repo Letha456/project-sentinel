@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:postman": "newman run postman/intern-project-api-collection.json -e postman/local.json --reporters cli,junit --reporter-junit-export reports/newman.xml",
+    "test:code": "playwright test",
+    "report": "playwright show-report"
+  },
   "keywords": [],
   "type": "commonjs",
   "devDependencies": {

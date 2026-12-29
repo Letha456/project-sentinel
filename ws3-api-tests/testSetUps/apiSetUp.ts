@@ -1,6 +1,7 @@
 import { test as base, expect, type APIRequestContext, type APIResponse } from '@playwright/test';
 import Ajv from 'ajv';
 import { address, card, newCustomer, type Credentials } from '../data/customers';
+import { defects, type DefectId } from '../data/defects';
 
 export type Customer = Credentials & { basketId: number; headers: { Authorization: string } };
 
@@ -64,7 +65,10 @@ export const test = base.extend<{ customerA: Customer; customerB: Customer }>({
   customerB: async ({ request }, use) => { await use(await createCustomer(request)); },
 });
 
-/** Marks a test that fails because of a real defect. Replace the text with the Jira key. */
-export const knownDefect = (title: string) => ({ annotation: { type: 'defect', description: title } });
+/** Marks a test that fails because of a real defect. Jira keys live in data/defects.ts. */
+export const knownDefect = (id: DefectId) => {
+  const { title, jira } = defects[id];
+  return { annotation: { type: 'defect', description: `${id}${jira && ` (${jira})`}: ${title}` } };
+};
 
 export { expect };
